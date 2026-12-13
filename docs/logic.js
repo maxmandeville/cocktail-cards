@@ -34,12 +34,12 @@
   /* One display line for an ingredient: {text, prefix} where prefix may be "Top:" etc. */
   function ingredientLine(ing) {
     var a = ing.amount, u = ing.unit, item = ing.item;
-    if (u === "top") return { prefix: "Top", text: item };
-    if (u === "float") return { prefix: "Float", text: item };
-    if (u === "rinse") return { prefix: "Rinse", text: item };
-    if (a === null || a === undefined) return { prefix: "", text: item };
-    var parts = [formatAmount(a), unitLabel(u, a), item].filter(Boolean);
-    return { prefix: "", text: parts.join(" ") };
+    if (u === "top") return { prefix: "Top", qty: "Top", name: item, text: item };
+    if (u === "float") return { prefix: "Float", qty: "Float", name: item, text: item };
+    if (u === "rinse") return { prefix: "Rinse", qty: "Rinse", name: item, text: item };
+    if (a === null || a === undefined) return { prefix: "", qty: "", name: item, text: item };
+    var qty = [formatAmount(a), unitLabel(u, a)].filter(Boolean).join(" ");
+    return { prefix: "", qty: qty, name: item, text: [qty, item].filter(Boolean).join(" ") };
   }
 
   function titleOf(r) { return r.title || "Untitled"; }

@@ -55,7 +55,7 @@
     app.innerHTML =
       '<input id="q" type="search" placeholder="Search drinks, ingredients, bars\u2026" value="' + esc(state.query) + '" aria-label="Search" autocomplete="off">' +
       '<div class="row between" style="margin:8px 0"><div class="row"><button id="ftoggle" aria-expanded="' + state.showFilters + '">Filters</button>' +
-      '<button id="rand">Surprise me</button></div><span id="n" class="muted small"></span></div>' +
+      '<button id="rand">Random drink</button></div><span id="n" class="muted small"></span></div>' +
       '<div id="filters" class="panel" ' + (state.showFilters ? "" : "hidden") + ">" +
         '<h3>Base spirit</h3>' + chipRow(FACETS.spirits, f.spirits, "spirits") +
         '<h3>Style</h3>' + chipRow(FACETS.tags, f.tags, "tags") +
@@ -131,10 +131,10 @@
     var ings = r.ingredients.map(function (ing) {
       var line = L.ingredientLine(ing);
       var miss = haveBar ? L.missingFor(IDX, { ingredients: [ing] }, state.owned, state.loose, state.home).length : 0;
-      var mark = haveBar ? (miss ? "\u2717" : "\u2713") : "";
-      return '<li class="ing ' + (haveBar ? (miss ? "lack" : "have") : "") + '"><span class="pre">' + esc(line.prefix) + "</span><span>" +
-        '<a href="#/ingredient/' + enc(ing.canonical) + '">' + esc(line.text) + "</a>" +
-        (ing.homemade ? '<span class="badge">house-made</span>' : "") + '</span><span class="mk" aria-hidden="true">' + mark + "</span></li>";
+      var mark = haveBar ? (miss ? "Need" : "Have") : "";
+      return '<li class="ing ' + (haveBar ? (miss ? "lack" : "have") : "") + '"><span class="q">' + esc(line.qty) + '</span><span class="nm">' +
+        '<a href="#/ingredient/' + enc(ing.canonical) + '">' + esc(line.name) + "</a>" +
+        (ing.homemade ? '<span class="badge">house-made</span>' : "") + '</span><span class="mk">' + mark + "</span></li>";
     }).join("");
     var missingAll = haveBar ? L.missingFor(IDX, r, state.owned, state.loose, state.home) : [];
     var status = haveBar ? (missingAll.length === 0 ?
@@ -151,7 +151,7 @@
     }).join("");
 
     app.innerHTML =
-      '<a class="back" href="#/" id="back">\u2190 All drinks</a>' +
+      '<a class="back" href="#/" id="back">Back to all drinks</a>' +
       "<h1>" + esc(L.titleOf(r)) + "</h1>" +
       (r.title_invented ? '<div class="muted small">This name was made up for the collection; the original had none visible.</div>' : "") +
       (src ? '<div class="muted">' + esc(src) + "</div>" : "") +
@@ -190,7 +190,7 @@
     var hm = IDX.rules.homemadeInfo[name];
     var owned = state.owned.has(name);
     app.innerHTML =
-      '<a class="back" href="#/" id="back">\u2190 All drinks</a><h1>' + esc(L.cap(name)) + "</h1>" +
+      '<a class="back" href="#/" id="back">Back to all drinks</a><h1>' + esc(L.cap(name)) + "</h1>" +
       (hm ? '<div class="muted">House-made component' + (hm.made_from.length ? ", made from " + esc(hm.made_from.join(", ")) : "") + "</div>" :
         '<div class="muted">' + esc(IDX.rules.category[name] || "") + "</div>") +
       (hm ? "" : '<div class="row" style="margin:10px 0"><button id="own" class="' + (owned ? "" : "primary") + '">' + (owned ? "Remove from my bar" : "I have this") + "</button></div>") +
@@ -216,7 +216,7 @@
       '<label class="switch"><input type="checkbox" id="loose"' + (state.loose ? " checked" : "") + '> Flexible matching (any rum for "rum", any amaro for "amaro", Cointreau for triple sec)</label>' +
       '<label class="switch"><input type="checkbox" id="home"' + (state.home ? " checked" : "") + '> Count drinks whose house-made parts I can make from my bottles</label>' +
       '<div id="body"></div>';
-    function sum() { $("#sum").textContent = state.owned.size ? state.owned.size + " ingredients selected." : "Tick what you have and I\u2019ll show what you can make."; }
+    function sum() { $("#sum").textContent = state.owned.size ? state.owned.size + " ingredients selected." : "Tick the bottles and ingredients you own. The app lists what you can make now and what is one ingredient short."; }
     function seg() { app.querySelectorAll(".seg button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-b") === state.barTab); }); }
     function body() {
       seg(); sum();
@@ -309,7 +309,7 @@
     var item = arr.filter(function (x) { return x.name === name; })[0];
     var recs = item ? item.recipes.map(function (id) { return IDX.byId[id]; }).filter(Boolean) : [];
     recs.sort(function (a, b) { return L.titleOf(a).localeCompare(L.titleOf(b)); });
-    app.innerHTML = '<a class="back" href="#/sources">\u2190 Bars &amp; people</a><h1>' + esc(name) + '</h1><div class="muted">' +
+    app.innerHTML = '<a class="back" href="#/sources">Back to bars &amp; people</a><h1>' + esc(name) + '</h1><div class="muted">' +
       (kind === "bar" ? "Bar" : "Creator") + "</div>" + recs.map(function (r) { return recipeCard(r); }).join("") +
       (recs.length ? "" : '<p class="empty">Nothing found.</p>');
   }

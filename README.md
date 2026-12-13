@@ -62,3 +62,9 @@ If the phone shows old data, bump `CACHE` in `docs/sw.js` (e.g. `cocktails-v2`).
 
 Three recipes carry `"title_invented": true` (Late Shift, Crescent Stir, Providence Dusk):
 the originals had no readable name. Rename by editing the title (and id) in the batch file.
+
+### Launch pages and design rules
+`docs/` includes `terms.html`, `privacy.html`, `robots.txt`, and favicon files (`icon.svg`, `icon-32.png`, `favicon.ico`, plus home-screen icons).
+Design: neo-Swiss (Helvetica stack, flush-left type, hairline rules, square corners, one red accent, no gradients, no emoji icons, no third-party scripts).
+Note: crawlers only read `robots.txt` at the root of a domain. On a project site (`user.github.io/repo/`) it is served one level down, so it is
+documentation of intent; the `robots` meta tag in each page is what search engines actually honour. A custom domain would make `robots.txt` effective.
