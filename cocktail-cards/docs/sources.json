@@ -1,0 +1,683 @@
+{
+ "creators": [
+  {
+   "name": "Adam Sousa",
+   "recipes": [
+    "armistice"
+   ]
+  },
+  {
+   "name": "Alex Palumbo",
+   "recipes": [
+    "white-strawberry-negroni"
+   ]
+  },
+  {
+   "name": "Alise Alicardi",
+   "recipes": [
+    "remake-remodel"
+   ]
+  },
+  {
+   "name": "Andrew Herron",
+   "recipes": [
+    "magic-city-margarita"
+   ]
+  },
+  {
+   "name": "Bobby Heugel",
+   "recipes": [
+    "the-brave"
+   ]
+  },
+  {
+   "name": "Brandon Bretz",
+   "recipes": [
+    "marie-antoinette"
+   ]
+  },
+  {
+   "name": "Chantal Tseng",
+   "recipes": [
+    "senor-monty"
+   ]
+  },
+  {
+   "name": "Charlie Szur",
+   "recipes": [
+    "m-and-m-negroni"
+   ]
+  },
+  {
+   "name": "Chris Ciesiel",
+   "recipes": [
+    "dirty-margarita"
+   ]
+  },
+  {
+   "name": "Chris Hannah",
+   "recipes": [
+    "crescent-stir"
+   ]
+  },
+  {
+   "name": "Chris Kiyuna",
+   "recipes": [
+    "nautical-mile"
+   ]
+  },
+  {
+   "name": "Codey Gifford and David McGee",
+   "recipes": [
+    "chardonello"
+   ]
+  },
+  {
+   "name": "David Norris",
+   "recipes": [
+    "spiced-pear-and-ginger-punch"
+   ]
+  },
+  {
+   "name": "Enzo Tana",
+   "recipes": [
+    "mary-and-camillo"
+   ]
+  },
+  {
+   "name": "Erick Castro",
+   "recipes": [
+    "pale-rider"
+   ]
+  },
+  {
+   "name": "Fionna Gemzon",
+   "recipes": [
+    "pale-fire"
+   ]
+  },
+  {
+   "name": "Gaya Trejo Mazzanti",
+   "recipes": [
+    "monte-nero"
+   ]
+  },
+  {
+   "name": "Hailey Burke",
+   "recipes": [
+    "pistachio-limoncello-spritz"
+   ]
+  },
+  {
+   "name": "Henry Kohler",
+   "recipes": [
+    "la-picosa"
+   ]
+  },
+  {
+   "name": "Hugo Ayala, Diego Galvan, Annette Loveless, and Casey Merrill",
+   "recipes": [
+    "down-the-rabbit-hole"
+   ]
+  },
+  {
+   "name": "Jeff Knott",
+   "recipes": [
+    "never-fails"
+   ]
+  },
+  {
+   "name": "Jeffrey Morgenthaler",
+   "recipes": [
+    "lone-ranger"
+   ]
+  },
+  {
+   "name": "Jessica Friedman",
+   "recipes": [
+    "limone-potente"
+   ]
+  },
+  {
+   "name": "Jonathan Armstrong",
+   "recipes": [
+    "matchlock"
+   ]
+  },
+  {
+   "name": "Jose Luis Leon",
+   "recipes": [
+    "mango-mezcalita"
+   ]
+  },
+  {
+   "name": "Julia Petiprin",
+   "recipes": [
+    "sand-bar"
+   ]
+  },
+  {
+   "name": "Kathryn \"Pepper\" Stashek",
+   "recipes": [
+    "residente"
+   ]
+  },
+  {
+   "name": "Kira Ellington",
+   "recipes": [
+    "suze-greenburg"
+   ]
+  },
+  {
+   "name": "Max Reis",
+   "recipes": [
+    "mazapan-infante"
+   ]
+  },
+  {
+   "name": "Maxx Kleiner",
+   "recipes": [
+    "dirty-daiquiri"
+   ]
+  },
+  {
+   "name": "McLain Hedges",
+   "recipes": [
+    "champagne-mojito"
+   ]
+  },
+  {
+   "name": "Michael McIlroy",
+   "recipes": [
+    "right-hand"
+   ]
+  },
+  {
+   "name": "Miles Macquarrie",
+   "recipes": [
+    "parisian-punch"
+   ]
+  },
+  {
+   "name": "Moe Aljaff and Juliette Larrouy",
+   "recipes": [
+    "frenchie"
+   ]
+  },
+  {
+   "name": "Naomi Levy",
+   "recipes": [
+    "milonga-swizzle"
+   ]
+  },
+  {
+   "name": "Nathan Myers",
+   "recipes": [
+    "skinny-jeans"
+   ]
+  },
+  {
+   "name": "Nicolas Torres",
+   "recipes": [
+    "quinine-cobbler"
+   ]
+  },
+  {
+   "name": "Nicole Yarovinsky",
+   "recipes": [
+    "corretto-martini"
+   ]
+  },
+  {
+   "name": "Olven Yu",
+   "recipes": [
+    "club-spritz-2"
+   ]
+  },
+  {
+   "name": "Paul McGee",
+   "recipes": [
+    "amaro-daiquiri"
+   ]
+  },
+  {
+   "name": "Phil Ward",
+   "recipes": [
+    "beefsteak-martini"
+   ]
+  },
+  {
+   "name": "Ricardo Rodriguez",
+   "recipes": [
+    "olive-oil-sour"
+   ]
+  },
+  {
+   "name": "Ricky Agustin",
+   "recipes": [
+    "plants-ride-free"
+   ]
+  },
+  {
+   "name": "Robby Dow",
+   "recipes": [
+    "campari-eggnog"
+   ]
+  },
+  {
+   "name": "Sam Ross",
+   "recipes": [
+    "left-hand"
+   ]
+  },
+  {
+   "name": "Sarah Morrissey",
+   "recipes": [
+    "pompier"
+   ]
+  },
+  {
+   "name": "Sean Skvarka and Matt Ross",
+   "recipes": [
+    "southern-gentleman"
+   ]
+  },
+  {
+   "name": "Sondre Kasin",
+   "recipes": [
+    "the-warriors"
+   ]
+  },
+  {
+   "name": "Takuma Watanabe",
+   "recipes": [
+    "maia"
+   ]
+  },
+  {
+   "name": "Travis Tober",
+   "recipes": [
+    "dirty-negroni"
+   ]
+  },
+  {
+   "name": "Trevor Easter",
+   "recipes": [
+    "butterscotch-den-freezer-martini"
+   ]
+  },
+  {
+   "name": "Victor Lopez",
+   "recipes": [
+    "fresa-fresca"
+   ]
+  }
+ ],
+ "bars": [
+  {
+   "name": "Anvil",
+   "city": "Houston",
+   "recipes": [
+    "the-brave"
+   ]
+  },
+  {
+   "name": "Arbor Hall",
+   "city": "Portland, Oregon",
+   "recipes": [
+    "skinny-jeans"
+   ]
+  },
+  {
+   "name": "Bar Conte",
+   "city": "Sydney",
+   "recipes": [
+    "mary-and-camillo"
+   ]
+  },
+  {
+   "name": "Bar Kabawa",
+   "city": "New York City",
+   "recipes": [
+    "residente"
+   ]
+  },
+  {
+   "name": "Bar Raval",
+   "city": "Toronto",
+   "recipes": [
+    "pistachio-limoncello-spritz"
+   ]
+  },
+  {
+   "name": "Barnacle",
+   "city": "Seattle",
+   "recipes": [
+    "monte-nero"
+   ]
+  },
+  {
+   "name": "Bespoke",
+   "city": "Wilmington, North Carolina",
+   "recipes": [
+    "campari-eggnog"
+   ]
+  },
+  {
+   "name": "Better Sorts Social Club",
+   "city": "Boston",
+   "recipes": [
+    "milonga-swizzle"
+   ]
+  },
+  {
+   "name": "Blyth & Burrows",
+   "city": "Portland, Maine",
+   "recipes": [
+    "armistice"
+   ]
+  },
+  {
+   "name": "Boon Fly Cafe",
+   "city": "Carneros, California",
+   "recipes": [
+    "down-the-rabbit-hole"
+   ]
+  },
+  {
+   "name": "Camparino in Galleria",
+   "city": "Milan",
+   "recipes": [
+    "porcini-negroni"
+   ]
+  },
+  {
+   "name": "Cara Cara Club",
+   "city": "Chicago",
+   "recipes": [
+    "club-spritz-2"
+   ]
+  },
+  {
+   "name": "Colonia Verde",
+   "city": "Brooklyn",
+   "recipes": [
+    "la-picosa"
+   ]
+  },
+  {
+   "name": "Confidant",
+   "city": "Brooklyn",
+   "recipes": [
+    "m-and-m-negroni"
+   ]
+  },
+  {
+   "name": "Cote Korean Steakhouse",
+   "city": "New York City",
+   "recipes": [
+    "the-warriors"
+   ]
+  },
+  {
+   "name": "Daisy Margarita Bar",
+   "city": "Sherman Oaks, California",
+   "recipes": [
+    "mazapan-infante"
+   ]
+  },
+  {
+   "name": "Dragonfly",
+   "city": "Detroit",
+   "recipes": [
+    "marie-antoinette"
+   ]
+  },
+  {
+   "name": "Echo Lake",
+   "city": "Brooklyn",
+   "recipes": [
+    "amaro-daiquiri"
+   ]
+  },
+  {
+   "name": "Fancypants",
+   "city": "Nashville",
+   "recipes": [
+    "spiced-pear-and-ginger-punch"
+   ]
+  },
+  {
+   "name": "Gilly's House of Cocktails",
+   "city": "San Diego",
+   "recipes": [
+    "pale-rider"
+   ]
+  },
+  {
+   "name": "Hey Palu",
+   "city": "Edinburgh",
+   "recipes": [
+    "white-strawberry-negroni"
+   ]
+  },
+  {
+   "name": "Holy Water",
+   "city": "San Francisco",
+   "recipes": [
+    "nautical-mile"
+   ]
+  },
+  {
+   "name": "HomeMakers Bar",
+   "city": "Cincinnati",
+   "recipes": [
+    "sand-bar"
+   ]
+  },
+  {
+   "name": "Jewel of the South",
+   "city": "New Orleans",
+   "recipes": [
+    "crescent-stir"
+   ]
+  },
+  {
+   "name": "Joe & Vera's",
+   "city": "Savannah, Georgia",
+   "recipes": [
+    "chardonello"
+   ]
+  },
+  {
+   "name": "Judy's",
+   "city": "Asbury Park, New Jersey",
+   "recipes": [
+    "olive-oil-sour"
+   ]
+  },
+  {
+   "name": "Kiesling",
+   "city": "Detroit",
+   "recipes": [
+    "suze-greenburg"
+   ]
+  },
+  {
+   "name": "Kimball House",
+   "city": "Atlanta",
+   "recipes": [
+    "parisian-punch"
+   ]
+  },
+  {
+   "name": "La Americana",
+   "city": "Mexico City",
+   "recipes": [
+    "mango-mezcalita"
+   ]
+  },
+  {
+   "name": "Le Veau d'Or",
+   "city": "New York City",
+   "recipes": [
+    "pompier"
+   ]
+  },
+  {
+   "name": "Leonessa",
+   "city": "New York City",
+   "recipes": [
+    "limone-potente"
+   ]
+  },
+  {
+   "name": "Long Island Bar",
+   "city": "Brooklyn",
+   "recipes": [
+    "beefsteak-martini"
+   ]
+  },
+  {
+   "name": "Martiny's",
+   "city": "New York City",
+   "recipes": [
+    "maia"
+   ]
+  },
+  {
+   "name": "Milk & Honey / Attaboy",
+   "city": "New York City",
+   "recipes": [
+    "left-hand",
+    "right-hand"
+   ]
+  },
+  {
+   "name": "Mixteca",
+   "city": "New York City",
+   "recipes": [
+    "fresa-fresca"
+   ]
+  },
+  {
+   "name": "Murray's Tavern",
+   "city": "Austin, Texas",
+   "recipes": [
+    "dirty-negroni"
+   ]
+  },
+  {
+   "name": "None of the Above",
+   "city": "St. Louis",
+   "recipes": [
+    "pale-fire"
+   ]
+  },
+  {
+   "name": "Oliver's",
+   "city": "Chicago",
+   "recipes": [
+    "dirty-daiquiri"
+   ]
+  },
+  {
+   "name": "Pacific Standard",
+   "city": "Portland, Oregon",
+   "recipes": [
+    "lone-ranger"
+   ]
+  },
+  {
+   "name": "Rosemary & Beauty Queen",
+   "city": "Nashville",
+   "recipes": [
+    "remake-remodel"
+   ]
+  },
+  {
+   "name": "Sagebrush",
+   "city": "Kansas City, Kansas",
+   "recipes": [
+    "dirty-margarita"
+   ]
+  },
+  {
+   "name": "Sarto",
+   "city": "Providence, Rhode Island",
+   "recipes": [
+    "providence-dusk"
+   ]
+  },
+  {
+   "name": "Tartan House",
+   "city": "Louisville",
+   "recipes": [
+    "never-fails"
+   ]
+  },
+  {
+   "name": "The Butterscotch Den",
+   "city": "Sacramento",
+   "recipes": [
+    "butterscotch-den-freezer-martini"
+   ]
+  },
+  {
+   "name": "The Joyce",
+   "city": "Miami",
+   "recipes": [
+    "magic-city-margarita"
+   ]
+  },
+  {
+   "name": "The Radicle",
+   "city": "Chicago",
+   "recipes": [
+    "corretto-martini"
+   ]
+  },
+  {
+   "name": "True Laurel",
+   "city": "San Francisco",
+   "recipes": [
+    "quinine-cobbler"
+   ]
+  },
+  {
+   "name": "U.S. Sherry Week Ambassador",
+   "city": "Washington, D.C.",
+   "recipes": [
+    "senor-monty"
+   ]
+  },
+  {
+   "name": "Whisler's",
+   "city": "Austin",
+   "recipes": [
+    "southern-gentleman"
+   ]
+  },
+  {
+   "name": "Yacht Club",
+   "city": "Denver",
+   "recipes": [
+    "champagne-mojito"
+   ]
+  },
+  {
+   "name": "Zig Zag Cafe",
+   "city": "Seattle",
+   "recipes": [
+    "plants-ride-free"
+   ]
+  },
+  {
+   "name": "schmuck.",
+   "city": "New York City",
+   "recipes": [
+    "frenchie"
+   ]
+  }
+ ]
+}
