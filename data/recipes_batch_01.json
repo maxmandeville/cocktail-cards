@@ -1,0 +1,92 @@
+{
+  "recipes": [
+    {
+      "id": "midnight-bocce",
+      "title": "Midnight Bocce",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Pineau des Charentes", "canonical": "pineau des charentes"},
+        {"amount": 1, "unit": "oz", "item": "Gin", "canonical": "gin"},
+        {"amount": 1, "unit": "oz", "item": "Fino Sherry", "canonical": "fino sherry"},
+        {"amount": 0.75, "unit": "oz", "item": "Aperol", "canonical": "aperol"},
+        {"amount": 1, "unit": "dash", "item": "Angostura", "canonical": "angostura bitters"}
+      ],
+      "method": "stir",
+      "strain": "double",
+      "glassware": "up",
+      "garnish": "Orange twist",
+      "source_image": "IMG_8991.jpg",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "naked-and-famous",
+      "title": "Naked & Famous",
+      "ingredients": [
+        {"amount": 0.75, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 0.75, "unit": "oz", "item": "Aperol", "canonical": "aperol"},
+        {"amount": 0.75, "unit": "oz", "item": "Strega", "canonical": "strega"},
+        {"amount": 0.75, "unit": "oz", "item": "Lime", "canonical": "lime juice"}
+      ],
+      "method": "shake",
+      "strain": "double",
+      "glassware": "up",
+      "garnish": "Lime",
+      "source_image": "IMG_8992.jpg",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "12-mile-limit",
+      "title": "12 Mile Limit",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Wray & Nephew", "canonical": "overproof rum"},
+        {"amount": 0.5, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 0.5, "unit": "oz", "item": "Cognac", "canonical": "cognac"},
+        {"amount": 0.5, "unit": "oz", "item": "Grenadine", "canonical": "grenadine"},
+        {"amount": 0.5, "unit": "oz", "item": "Lemon", "canonical": "lemon juice"}
+      ],
+      "method": "shake",
+      "strain": "double",
+      "glassware": "rocks",
+      "garnish": "Cherry",
+      "source_image": "IMG_8993.jpg",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "martinez",
+      "title": "Martinez",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Gin", "canonical": "gin"},
+        {"amount": 1.5, "unit": "oz", "item": "Sweet Vermouth", "canonical": "sweet vermouth"},
+        {"amount": 0.25, "unit": "oz", "item": "Luxardo Maraschino", "canonical": "maraschino liqueur"},
+        {"amount": 2, "unit": "dash", "item": "Angostura Bitters", "canonical": "angostura bitters"}
+      ],
+      "method": "stir",
+      "strain": "single",
+      "glassware": "up",
+      "garnish": "Cherry",
+      "source_image": "IMG_8994.jpg",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "breakfast-margarita",
+      "title": "Breakfast Margarita",
+      "ingredients": [
+        {"amount": 1.75, "unit": "oz", "item": "Blanco Tequila", "canonical": "blanco tequila"},
+        {"amount": 1, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Grand Marnier", "canonical": "grand marnier"},
+        {"amount": 0.5, "unit": "oz", "item": "Agave Syrup", "canonical": "agave syrup"},
+        {"amount": 0.25, "unit": "oz", "item": "Orange Marmalade", "canonical": "orange marmalade"}
+      ],
+      "method": "shake",
+      "strain": "double",
+      "glassware": "rocks",
+      "garnish": "Orange peel",
+      "source_image": "IMG_8995.jpg",
+      "needs_review": false,
+      "review_notes": []
+    }
+  ]
+}

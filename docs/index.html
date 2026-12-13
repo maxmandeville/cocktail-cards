@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cocktail Collection</title>
+<meta name="description" content="Searchable cocktail recipes with a what-can-I-make bar checklist.">
+<meta name="theme-color" content="#9a3b24">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#/">Cocktail Collection</a><span id="count" class="muted"></span></header>
+<main id="app" tabindex="-1"><p class="muted pad">Loading recipes…</p></main>
+<nav class="tabs" aria-label="Main">
+  <a href="#/" data-tab="browse">Browse</a>
+  <a href="#/bar" data-tab="bar">My bar</a>
+  <a href="#/sources" data-tab="sources">Bars &amp; people</a>
+</nav>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

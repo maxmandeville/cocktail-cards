@@ -1,0 +1,283 @@
+{
+  "recipes": [
+    {
+      "id": "trinidad-sour",
+      "title": "Trinidad Sour",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Angostura", "canonical": "angostura bitters"},
+        {"amount": 1, "unit": "oz", "item": "Orgeat", "canonical": "orgeat"},
+        {"amount": 0.75, "unit": "oz", "item": "Lemon", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Overproof Rye", "canonical": "overproof rye whiskey"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9028.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "vieux-carre-too",
+      "title": "Vieux Carré Too",
+      "ingredients": [
+        {"amount": 0.75, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 0.75, "unit": "oz", "item": "Cognac", "canonical": "cognac"},
+        {"amount": 0.75, "unit": "oz", "item": "Pineau des Charentes", "canonical": "pineau des charentes"},
+        {"amount": 0.25, "unit": "oz", "item": "Bénédictine", "canonical": "benedictine"},
+        {"amount": 2, "unit": "dash", "item": "Angostura", "canonical": "angostura bitters"},
+        {"amount": 2, "unit": "dash", "item": "Peychaud's", "canonical": "peychauds bitters"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": "Cherry",
+      "source_image": "IMG_9029.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "expense-account",
+      "title": "Expense Account",
+      "ingredients": [
+        {"amount": 0.5, "unit": "oz", "item": "Dark Rum", "canonical": "dark rum"},
+        {"amount": 0.5, "unit": "oz", "item": "Blackstrap Rum", "canonical": "blackstrap rum"},
+        {"amount": 0.5, "unit": "oz", "item": "Calvados", "canonical": "calvados"},
+        {"amount": 0.5, "unit": "oz", "item": "Benedictine", "canonical": "benedictine"},
+        {"amount": 1, "unit": "barspoon", "item": "Maple Syrup", "canonical": "maple syrup"},
+        {"amount": 1, "unit": "dash", "item": "Orange Bitters", "canonical": "orange bitters"},
+        {"amount": null, "unit": "rinse", "item": "Absinthe", "canonical": "absinthe"}
+      ],
+      "method": "stir",
+      "method_detail": "Absinthe-rinsed glass",
+      "strain": "single",
+      "glassware": "coupe",
+      "ice": null,
+      "garnish": "Orange twist",
+      "source_image": "IMG_9030.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "negroni-paradiso",
+      "title": "Negroni Paradiso",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Vanilla Orange Cordial", "canonical": "vanilla orange cordial"},
+        {"amount": 0.75, "unit": "oz", "item": "Gin", "canonical": "gin"},
+        {"amount": 0.75, "unit": "oz", "item": "Campari", "canonical": "campari"},
+        {"amount": 0.5, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 1, "unit": "count", "item": "Egg", "canonical": "egg"},
+        {"amount": 2, "unit": "oz", "item": "Soda Water", "canonical": "soda water"}
+      ],
+      "method": "shake",
+      "method_detail": "Dry shake, then wet shake; double strain over ice; top with soda",
+      "strain": "double",
+      "glassware": "highball",
+      "ice": "with ice",
+      "garnish": "Orange Peel",
+      "source_image": "IMG_9031.jpg",
+      "notes": "Glass not on the card; suggested from the drink's style and volume",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "lancelots-deception",
+      "title": "Lancelot's Deception",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Aged Gin", "canonical": "aged gin"},
+        {"amount": 0.5, "unit": "oz", "item": "Benedictine", "canonical": "benedictine"},
+        {"amount": 0.5, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 0.25, "unit": "oz", "item": "Green Chartreuse", "canonical": "green chartreuse"},
+        {"amount": 4, "unit": "dash", "item": "Rhubarb Bitters", "canonical": "rhubarb bitters"},
+        {"amount": null, "unit": "rinse", "item": "Amaro Montenegro", "canonical": "amaro montenegro"}
+      ],
+      "method": "shake",
+      "method_detail": "Amaro Montenegro-rinsed glass",
+      "strain": "double",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9033.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "fade-to-black",
+      "title": "Fade to Black",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 1, "unit": "oz", "item": "Ramazzotti", "canonical": "amaro ramazzotti"},
+        {"amount": 0.5, "unit": "oz", "item": "Smith and Cross", "canonical": "jamaican rum"},
+        {"amount": 0.25, "unit": "oz", "item": "Agave Syrup", "canonical": "agave syrup"},
+        {"amount": 1, "unit": "count", "item": "Egg White", "canonical": "egg white"},
+        {"amount": 1, "unit": "pinch", "item": "Salt", "canonical": "salt"},
+        {"amount": 2, "unit": "dash", "item": "Mole Bitters", "canonical": "mole bitters"},
+        {"amount": 2, "unit": "oz", "item": "Negra Modelo", "canonical": "negra modelo"}
+      ],
+      "method": "shake",
+      "method_detail": "Dry shake, then shake with ice; strain; top with beer",
+      "strain": "single",
+      "glassware": "highball",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9034.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "johann-goes-to-mexico",
+      "title": "Johann goes to Mexico",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 0.5, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Demerara Syrup", "canonical": "demerara syrup"},
+        {"amount": 0.5, "unit": "oz", "item": "Angostura Bitters", "canonical": "angostura bitters"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9035.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "blood-and-sand-improved",
+      "title": "Blood & Sand: improved",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Scotch", "canonical": "scotch"},
+        {"amount": 1, "unit": "oz", "item": "Acid Adjusted OJ", "canonical": "orange juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Sweet Vermouth", "canonical": "sweet vermouth"},
+        {"amount": 0.5, "unit": "oz", "item": "Cherry Heering", "canonical": "cherry heering"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Cherry",
+      "source_image": "IMG_9036.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "ostrich-rampage",
+      "title": "Ostrich Rampage",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Bourbon", "canonical": "bourbon"},
+        {"amount": 1, "unit": "oz", "item": "Rum", "canonical": "rum"},
+        {"amount": 0.25, "unit": "oz", "item": "Pineapple Juice", "canonical": "pineapple juice"},
+        {"amount": 1, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Falernum", "canonical": "velvet falernum"},
+        {"amount": 4, "unit": "dash", "item": "Tiki Bitters", "canonical": "tiki bitters"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "collins",
+      "ice": "crushed",
+      "garnish": "Mint, cherry, pineapple, straw",
+      "source_image": "IMG_9037.jpg",
+      "notes": "Glass not on the card; suggested from the drink's style and volume",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "tomatini",
+      "title": "Tomatini",
+      "ingredients": [
+        {"amount": 1.75, "unit": "oz", "item": "Vodka", "canonical": "vodka"},
+        {"amount": 0.3, "unit": "oz", "item": "White Balsamic", "canonical": "white balsamic vinegar"},
+        {"amount": 0.25, "unit": "oz", "item": "Simple", "canonical": "simple syrup"},
+        {"amount": 100, "unit": "g", "item": "Cherry Tomatoes", "canonical": "cherry tomatoes"},
+        {"amount": 1, "unit": "pinch", "item": "Salt", "canonical": "salt"},
+        {"amount": null, "unit": "bit", "item": "Pepper", "canonical": "pepper"}
+      ],
+      "method": "shake",
+      "method_detail": "Muddle cherry tomatoes first",
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Cherry Tomato",
+      "source_image": "IMG_9038.jpg",
+      "notes": "Pepper listed as 'small bit of pepper'",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "madison-park-smash",
+      "title": "Madison Park Smash",
+      "ingredients": [
+        {"amount": 8, "unit": "oz", "item": "Cognac", "canonical": "cognac"},
+        {"amount": 8, "unit": "oz", "item": "Cointreau", "canonical": "cointreau"},
+        {"amount": 6, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 2, "unit": "oz", "item": "Demerara Syrup", "canonical": "demerara syrup"},
+        {"amount": null, "unit": "sprigs", "item": "Mint Sprigs", "canonical": "mint"}
+      ],
+      "method": "shake",
+      "method_detail": "Roll shake; pour into glass with mint at the bottom, lemon wheel on the side, and crushed ice",
+      "strain": null,
+      "glassware": "rocks",
+      "ice": "crushed",
+      "garnish": "Mint and Angostura",
+      "source_image": "IMG_9039.jpg",
+      "notes": "Batch recipe (large quantities, multiple servings). Glass not on the card; suggested from the drink's style and volume",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "hot-toddy",
+      "title": "Hot Toddy",
+      "ingredients": [
+        {"amount": 8, "unit": "oz", "item": "Green Tea", "canonical": "green tea"},
+        {"amount": 2, "unit": "oz", "item": "Rum", "canonical": "rum"},
+        {"amount": 1, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.75, "unit": "oz", "item": "Maple Syrup", "canonical": "maple syrup"}
+      ],
+      "method": "build",
+      "method_detail": "Make hot tea; mix all ingredients in a large mug",
+      "strain": null,
+      "glassware": "large mug",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9040.jpg",
+      "notes": "Served hot",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "i-saw-mommy",
+      "title": "I Saw Mommy",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Vodka", "canonical": "vodka"},
+        {"amount": 0.75, "unit": "oz", "item": "Grapefruit Juice", "canonical": "grapefruit juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Simple", "canonical": "simple syrup"},
+        {"amount": 0.25, "unit": "oz", "item": "Fernet Menta", "canonical": "fernet menta"},
+        {"amount": 0.25, "unit": "oz", "item": "Chocolate Syrup", "canonical": "chocolate syrup"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "flute",
+      "ice": "crushed",
+      "garnish": null,
+      "source_image": "IMG_9041.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    }
+  ]
+}

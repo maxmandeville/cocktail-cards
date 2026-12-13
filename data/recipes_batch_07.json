@@ -1,0 +1,512 @@
+{
+  "recipes": [
+    {
+      "id": "beefsteak-martini",
+      "title": "Beefsteak Martini",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Gin", "canonical": "gin"},
+        {"amount": 0.5, "unit": "oz", "item": "Shiso-infused gin", "canonical": "shiso-infused gin", "homemade": true, "made_from": ["gin"]},
+        {"amount": 1, "unit": "oz", "item": "Dry vermouth", "canonical": "dry vermouth"},
+        {"amount": 1, "unit": "oz", "item": "Blanc or bianco vermouth", "canonical": "blanc vermouth"}
+      ],
+      "method": "stir",
+      "method_detail": "Stir with ice until chilled and strain into a chilled glass; spritz shiso-infused gin over the top",
+      "strain": "single",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Shiso-infused gin in an atomizer (or a torn shiso leaf)",
+      "tools": ["barspoon", "strainer"],
+      "preps": [
+        {"name": "Shiso-infused gin", "summary": "Infuse 25 g fresh shiso leaves in a bottle of gin overnight at room temperature, then strain and bottle."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Phil Ward", "bar": "Long Island Bar", "city": "Brooklyn", "adapted": false},
+      "source_image": "IMG_9100.jpg",
+      "notes": "Without the infusion: use 2 oz gin and stir with 3 torn shiso leaves, letting them sit briefly before adding ice; rub a torn leaf around the glass rim",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "the-brave",
+      "title": "The Brave",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 1, "unit": "oz", "item": "Blanco tequila", "canonical": "blanco tequila"},
+        {"amount": 0.5, "unit": "oz", "item": "Averna", "canonical": "averna"},
+        {"amount": 0.25, "unit": "oz", "item": "Curacao or Grand Marnier", "canonical": "orange curacao"},
+        {"amount": 3, "unit": "drop", "item": "Angostura bitters (sprayed or dropped on top)", "canonical": "angostura bitters"}
+      ],
+      "method": "build",
+      "method_detail": "Combine in a wine glass and swirl gently; no ice. Spray 3 bursts of Angostura on the surface, then spray the oils of a flamed coin-size orange peel over the drink",
+      "strain": null,
+      "glassware": "wine glass",
+      "ice": null,
+      "garnish": "Flamed orange peel",
+      "tools": ["atomizer"],
+      "preps": [],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Bobby Heugel", "bar": "Anvil", "city": "Houston", "adapted": false},
+      "source_image": "IMG_9101.jpg",
+      "notes": "Served at room temperature; on the bar's menu since 2009",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "club-spritz-2",
+      "title": "Club Spritz #2",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Cocchi Americano", "canonical": "cocchi americano"},
+        {"amount": 0.5, "unit": "oz", "item": "Coffee liqueur", "canonical": "coffee liqueur"},
+        {"amount": 0.5, "unit": "oz", "item": "Manzanilla sherry", "canonical": "manzanilla sherry"},
+        {"amount": 0.5, "unit": "oz", "item": "Yuzu liqueur", "canonical": "yuzu liqueur"},
+        {"amount": 0.25, "unit": "oz", "item": "Fresh lemon juice", "canonical": "lemon juice"},
+        {"amount": null, "unit": "top", "item": "Chilled Prosecco", "canonical": "prosecco"}
+      ],
+      "method": "build",
+      "method_detail": "Combine everything except the Prosecco in an ice-filled wine glass, stir gently, then top with Prosecco",
+      "strain": null,
+      "glassware": "wine glass",
+      "ice": "with ice",
+      "garnish": "Fresh thyme sprig",
+      "tools": ["barspoon"],
+      "preps": [],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Olven Yu", "bar": "Cara Cara Club", "city": "Chicago", "adapted": false},
+      "source_image": "IMG_9102.jpg",
+      "notes": "Cooler-weather entry in the bar's seasonal Club Spritz series; glass listed as 'large wine'",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "maia",
+      "title": "Maia",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Shochu", "canonical": "shochu"},
+        {"amount": 2, "unit": "oz", "item": "Pineapple juice", "canonical": "pineapple juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Fresh or bottled yuzu juice", "canonical": "yuzu juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Basil syrup", "canonical": "basil syrup", "homemade": true, "made_from": ["simple syrup"]}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "coupe",
+      "ice": null,
+      "garnish": "Basil leaf",
+      "tools": ["shaker", "strainer"],
+      "preps": [
+        {"name": "Basil syrup", "summary": "Blend 2 cups of 1:1 simple syrup with 1 bunch of fresh basil leaves until fully incorporated, then strain. Keeps 2 to 3 days in the fridge."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Takuma Watanabe", "bar": "Martiny's", "city": "New York City", "adapted": false},
+      "source_image": "IMG_9103.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "pompier",
+      "title": "Pompier",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Dry vermouth", "canonical": "dry vermouth"},
+        {"amount": 0.25, "unit": "oz", "item": "Creme de cassis", "canonical": "creme de cassis"},
+        {"amount": 1.5, "unit": "oz", "item": "Sparkling wine", "canonical": "sparkling wine"},
+        {"amount": 1.5, "unit": "oz", "item": "Chilled soda water", "canonical": "soda water"}
+      ],
+      "method": "build",
+      "method_detail": "Combine the vermouth and cassis in a Collins glass with 2 ice cubes and a splash of soda; stir briefly and add the garnish. Add the sparkling wine, more ice, and the rest of the soda",
+      "strain": null,
+      "glassware": "collins",
+      "ice": "with ice",
+      "garnish": "Horse's neck lemon twist",
+      "tools": ["barspoon"],
+      "preps": [
+        {"name": "Horse's neck lemon twist", "summary": "Peel the yellow zest of a small lemon in one long, wide piece and curl most of it around the inside of the glass, leaving one end over the rim."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Sarah Morrissey", "bar": "Le Veau d'Or", "city": "New York City", "adapted": true},
+      "source_image": "IMG_9104.jpg",
+      "notes": "A French highball",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "pale-rider",
+      "title": "Pale Rider",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Reposado tequila", "canonical": "reposado tequila"},
+        {"amount": 0.5, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 0.5, "unit": "oz", "item": "Dry vermouth", "canonical": "dry vermouth"},
+        {"amount": 0.5, "unit": "oz", "item": "Cointreau", "canonical": "cointreau"},
+        {"amount": 2, "unit": "dash", "item": "Angostura bitters", "canonical": "angostura bitters"},
+        {"amount": 2, "unit": "dash", "item": "Orange bitters", "canonical": "orange bitters"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Lemon twist",
+      "tools": ["barspoon", "strainer"],
+      "preps": [],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Erick Castro", "bar": "Gilly's House of Cocktails", "city": "San Diego", "adapted": false},
+      "source_image": "IMG_9105.jpg",
+      "notes": "Glass listed as double Old Fashioned",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "sand-bar",
+      "title": "Sand Bar",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Cucumber-infused dry vermouth", "canonical": "cucumber-infused dry vermouth", "homemade": true, "made_from": ["dry vermouth"]},
+        {"amount": 0.5, "unit": "oz", "item": "Blanc vermouth", "canonical": "blanc vermouth"},
+        {"amount": 0.5, "unit": "oz", "item": "Elderflower liqueur", "canonical": "elderflower liqueur"},
+        {"amount": 1, "unit": "dash", "item": "Saline solution (or a tiny pinch of sea salt)", "canonical": "salt solution"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "coupe",
+      "ice": null,
+      "garnish": "Cucumber wheel",
+      "tools": ["barspoon", "strainer"],
+      "preps": [
+        {"name": "Cucumber-infused vermouth", "summary": "Add 1 peeled, chopped cucumber to a jar with a 750 ml bottle of dry vermouth; infuse 24 hours in the refrigerator, then strain and bottle. Use within 30 days and keep refrigerated."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Julia Petiprin", "bar": "HomeMakers Bar", "city": "Cincinnati", "adapted": false},
+      "source_image": "IMG_9106.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "butterscotch-den-freezer-martini",
+      "title": "The Butterscotch Den Freezer Martini",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "London dry gin (the bar uses Fords)", "canonical": "gin"},
+        {"amount": 0.75, "unit": "oz", "item": "Dry vermouth", "canonical": "dry vermouth"},
+        {"amount": 0.75, "unit": "oz", "item": "Blanc or bianco vermouth", "canonical": "blanc vermouth"},
+        {"amount": 0.75, "unit": "oz", "item": "Filtered water", "canonical": "water"}
+      ],
+      "method": "batch",
+      "method_detail": "Combine in a sturdy bottle, leaving room at the top for expansion, and freeze for several hours until thoroughly chilled but not frozen solid; pour into chilled glasses",
+      "strain": null,
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Olives, lemon twists, or cocktail onions",
+      "tools": [],
+      "preps": [],
+      "servings": 1,
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Trevor Easter", "bar": "The Butterscotch Den", "city": "Sacramento", "adapted": false},
+      "source_image": "IMG_9107.jpg",
+      "notes": "Amounts are for one serving. A 750 ml bottle holds about 7 servings: 10.5 oz gin and 5.25 oz each of the dry vermouth, blanc vermouth, and water. If it freezes solid, let it loosen in the fridge and shake before serving. Glass listed as 'cocktail'",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "armistice",
+      "title": "Armistice",
+      "ingredients": [
+        {"amount": 16, "unit": "oz", "item": "Olive oil and marjoram-infused vodka", "canonical": "olive oil and marjoram-infused vodka", "homemade": true, "made_from": ["vodka"]},
+        {"amount": 2, "unit": "oz", "item": "Dry vermouth", "canonical": "dry vermouth"},
+        {"amount": 4, "unit": "oz", "item": "Water", "canonical": "water"},
+        {"amount": 0.25, "unit": "g", "item": "Sea salt", "canonical": "salt"}
+      ],
+      "method": "batch",
+      "method_detail": "Combine in a large container, stir to dissolve the salt, bottle, and freeze for several hours; pour 3.5 oz into a chilled glass",
+      "strain": null,
+      "glassware": "nick & nora",
+      "ice": null,
+      "garnish": "Lemon twist",
+      "tools": [],
+      "preps": [
+        {"name": "Olive oil and marjoram-infused vodka", "summary": "Combine 16 oz vodka with 1.5 oz extra virgin olive oil and 10 g fresh marjoram sprigs; agitate and let sit 24 hours at room temperature. Freeze overnight to solidify the oil, then strain through a chinois or cheesecloth and again through a coffee filter."}
+      ],
+      "servings": 8,
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Adam Sousa", "bar": "Blyth & Burrows", "city": "Portland, Maine", "adapted": false},
+      "source_image": "IMG_9108.jpg",
+      "notes": "Batched freezer martini; the amounts above make 8 servings",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "olive-oil-sour",
+      "title": "Olive Oil Sour",
+      "ingredients": [
+        {"amount": 0.75, "unit": "oz", "item": "Fresh lemon juice", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Grappa", "canonical": "grappa"},
+        {"amount": 0.5, "unit": "oz", "item": "Aged rum", "canonical": "aged rum"},
+        {"amount": 0.5, "unit": "oz", "item": "Thyme-infused honey syrup", "canonical": "thyme honey syrup", "homemade": true, "made_from": ["honey"]},
+        {"amount": 0.25, "unit": "oz", "item": "Dry marsala", "canonical": "dry marsala"},
+        {"amount": 0.25, "unit": "oz", "item": "Olive oil", "canonical": "olive oil"},
+        {"amount": 1, "unit": "count", "item": "Fresh egg white (pasteurized if you like)", "canonical": "egg white"}
+      ],
+      "method": "shake",
+      "method_detail": "Shake with two ice cubes until they melt, then double strain",
+      "strain": "double",
+      "glassware": "nick & nora",
+      "ice": null,
+      "garnish": "Freshly grated nutmeg",
+      "tools": ["shaker", "strainer", "fine strainer"],
+      "preps": [
+        {"name": "Thyme-infused honey syrup", "summary": "Steep 2 g fresh thyme in 4 oz hot filtered water for 20 minutes, strain, then stir in 160 g honey until dissolved. Refrigerate up to 3 weeks."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Ricardo Rodriguez", "bar": "Judy's", "city": "Asbury Park, New Jersey", "adapted": false},
+      "source_image": "IMG_9109.jpg",
+      "notes": "Inspired by a whiskey sour at Bar Leone in Hong Kong",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "dirty-negroni",
+      "title": "Dirty Negroni",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Olive oil-washed gin", "canonical": "olive oil-washed gin", "homemade": true, "made_from": ["gin"]},
+        {"amount": 1, "unit": "oz", "item": "Campari", "canonical": "campari"},
+        {"amount": 1, "unit": "oz", "item": "Sweet vermouth", "canonical": "sweet vermouth"},
+        {"amount": 3, "unit": "dash", "item": "Bitter Truth Olive Bitters", "canonical": "olive bitters"},
+        {"amount": 3, "unit": "dash", "item": "Saline solution (4:1 water to salt)", "canonical": "salt solution"}
+      ],
+      "method": "stir",
+      "method_detail": "Stir in a mixing glass with ice until chilled, then strain over a large ice cube",
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Green olive",
+      "tools": ["barspoon", "mixing glass"],
+      "preps": [
+        {"name": "Olive oil-washed gin", "summary": "Stir a 750 ml bottle of gin with 2 oz olive oil in a large resealable container, freeze overnight to solidify the oil, then strain through a chinois or cheesecloth and again through a coffee filter. Use within 2 weeks."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Travis Tober", "bar": "Murray's Tavern", "city": "Austin, Texas", "adapted": false},
+      "source_image": "IMG_9110.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "porcini-negroni",
+      "title": "Porcini Negroni",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Porcini-infused Campari", "canonical": "porcini-infused campari", "homemade": true, "made_from": ["campari"]},
+        {"amount": 1, "unit": "oz", "item": "Aged Jamaican rum (the bar uses Appleton 12 year)", "canonical": "jamaican rum"},
+        {"amount": 1, "unit": "oz", "item": "Sweet vermouth", "canonical": "sweet vermouth"},
+        {"amount": 0.25, "unit": "oz", "item": "Frangelico", "canonical": "frangelico"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Dried porcini",
+      "tools": ["barspoon", "strainer"],
+      "preps": [
+        {"name": "Porcini-infused Campari", "summary": "Combine 40 g dried porcini with 1 liter of Campari in a sealed food-safe container and hold in a sous-vide bath at 125 F for 2 hours (or in a pan of hot, not simmering, water on low heat for 2 hours)."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": null, "bar": "Camparino in Galleria", "city": "Milan", "adapted": false},
+      "source_image": "IMG_9111.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "mary-and-camillo",
+      "title": "Mary & Camillo",
+      "ingredients": [
+        {"amount": 0.75, "unit": "oz", "item": "Gin", "canonical": "gin"},
+        {"amount": 0.75, "unit": "oz", "item": "Sweet vermouth", "canonical": "sweet vermouth"},
+        {"amount": 0.75, "unit": "oz", "item": "Campari", "canonical": "campari"},
+        {"amount": 0.5, "unit": "oz", "item": "Tomato mix", "canonical": "tomato mix", "homemade": true, "made_from": ["tomato juice"]},
+        {"amount": 0.5, "unit": "oz", "item": "Fresh lemon juice", "canonical": "lemon juice"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Fresh cucumber slice",
+      "tools": ["barspoon", "strainer"],
+      "preps": [
+        {"name": "Tomato mix", "summary": "Combine 10 oz tomato juice, 1.5 oz strained fresh cucumber juice, 0.5 oz citric acid solution (10:1 water to powdered citric acid), 0.5 tsp sea salt, 8 drops soy sauce, and 8 drops Tabasco; adjust to taste. Heat to 160-165 F (no boil) for at least 30 seconds to pasteurize, cool, strain through cheesecloth in a chinois and then a coffee filter, and refrigerate up to 1 week."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Enzo Tana", "bar": "Bar Conte", "city": "Sydney", "adapted": false},
+      "source_image": "IMG_9112.jpg",
+      "notes": "A Negroni and Bloody Mary mash-up",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "white-strawberry-negroni",
+      "title": "White Strawberry Negroni",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "London dry gin", "canonical": "gin"},
+        {"amount": 1, "unit": "oz", "item": "Chamberyzette vermouth", "canonical": "chamberyzette"},
+        {"amount": 1, "unit": "oz", "item": "White bitter (the bar uses Luxardo Bitter Bianco)", "canonical": "bitter bianco"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Dehydrated strawberry (or a slice of fresh strawberry)",
+      "tools": ["barspoon", "strainer"],
+      "preps": [],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": "September/October 2025", "creator": "Alex Palumbo", "bar": "Hey Palu", "city": "Edinburgh", "adapted": false},
+      "source_image": "IMG_9113.jpg",
+      "notes": "Chamberyzette is a strawberry-flavored French vermouth",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "the-warriors",
+      "title": "The Warriors",
+      "ingredients": [
+        {"amount": 1.25, "unit": "oz", "item": "Blanco tequila", "canonical": "blanco tequila"},
+        {"amount": 1, "unit": "oz", "item": "Fresh lime juice", "canonical": "lime juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Mezcal espadin", "canonical": "mezcal"},
+        {"amount": 0.5, "unit": "oz", "item": "Cocchi Aperitivo Rosa", "canonical": "cocchi aperitivo rosa"},
+        {"amount": 0.5, "unit": "oz", "item": "Pomegranate syrup (1:1 pomegranate juice to cane sugar)", "canonical": "pomegranate syrup", "homemade": true, "made_from": ["pomegranate juice"]},
+        {"amount": 6, "unit": "dash", "item": "Orange habanero tincture", "canonical": "orange habanero tincture", "homemade": true, "made_from": ["vodka"]}
+      ],
+      "method": "shake",
+      "method_detail": "Shake with ice for 15 to 20 seconds, then double strain over a large ice cube",
+      "strain": "double",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Bay leaf",
+      "tools": ["shaker", "strainer", "fine strainer"],
+      "preps": [
+        {"name": "Orange habanero tincture", "summary": "Combine 1 cup of high-proof vodka with 2 chopped orange habaneros, infuse 48 hours at room temperature, and strain into a dropper bottle. Keeps up to a year at room temperature."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Sondre Kasin", "bar": "Cote Korean Steakhouse", "city": "New York City", "adapted": false},
+      "source_image": "IMG_9114.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "nautical-mile",
+      "title": "Nautical Mile",
+      "ingredients": [
+        {"amount": 1.25, "unit": "oz", "item": "London dry gin", "canonical": "gin"},
+        {"amount": 0.75, "unit": "oz", "item": "Fresh lemon juice", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Calvados", "canonical": "calvados"},
+        {"amount": 0.5, "unit": "oz", "item": "Orgeat", "canonical": "orgeat"},
+        {"amount": 0.25, "unit": "oz", "item": "Pisco", "canonical": "pisco"},
+        {"amount": 0.25, "unit": "oz", "item": "Honey syrup (3:1)", "canonical": "honey syrup"},
+        {"amount": 1, "unit": "dash", "item": "Mole bitters", "canonical": "mole bitters"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "coupe",
+      "ice": null,
+      "garnish": null,
+      "tools": ["shaker", "strainer", "fine strainer"],
+      "preps": [],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Chris Kiyuna", "bar": "Holy Water", "city": "San Francisco", "adapted": false},
+      "source_image": "IMG_9115.jpg",
+      "notes": "No garnish listed",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "dirty-daiquiri",
+      "title": "Dirty Daiquiri",
+      "ingredients": [
+        {"amount": 0.75, "unit": "oz", "item": "Calvados", "canonical": "calvados"},
+        {"amount": 0.75, "unit": "oz", "item": "White rum", "canonical": "white rum"},
+        {"amount": 0.75, "unit": "oz", "item": "Rhum agricole blanc", "canonical": "rhum agricole"},
+        {"amount": 0.75, "unit": "oz", "item": "Fresh lime juice", "canonical": "lime juice"},
+        {"amount": 0.75, "unit": "oz", "item": "Simple syrup (1:1)", "canonical": "simple syrup"},
+        {"amount": 0.5, "unit": "oz", "item": "Cocchi Americano", "canonical": "cocchi americano"},
+        {"amount": 0.33, "unit": "oz", "item": "Olive brine", "canonical": "olive brine"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "nick & nora",
+      "ice": null,
+      "garnish": "Olive",
+      "tools": ["shaker", "strainer"],
+      "preps": [],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Maxx Kleiner", "bar": "Oliver's", "city": "Chicago", "adapted": false},
+      "source_image": "IMG_9116.jpg",
+      "notes": "A daiquiri and dirty martini hybrid",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "spiced-pear-and-ginger-punch",
+      "title": "Spiced Pear & Ginger Punch",
+      "ingredients": [
+        {"amount": 12, "unit": "oz", "item": "Spice-infused rum", "canonical": "spice-infused rum", "homemade": true, "made_from": ["aged rum"]},
+        {"amount": 8, "unit": "oz", "item": "Pear puree (such as Perfect Puree)", "canonical": "pear puree"},
+        {"amount": 6, "unit": "oz", "item": "Ginger syrup (2:3 ginger juice to sugar)", "canonical": "ginger syrup"},
+        {"amount": 4, "unit": "oz", "item": "Fresh lemon juice", "canonical": "lemon juice"},
+        {"amount": 750, "unit": "ml", "item": "Cava", "canonical": "cava"}
+      ],
+      "method": "batch",
+      "method_detail": "Combine everything except the Cava in a container or large pitcher and chill overnight; add to a punch bowl, top with chilled Cava, stir gently, and serve over ice",
+      "strain": null,
+      "glassware": "punch cup",
+      "ice": "with ice",
+      "garnish": "Pear slices (fresh or dehydrated), lemon wheels (fresh or dehydrated), cinnamon sticks, star anise",
+      "tools": ["punch bowl or pitcher"],
+      "preps": [
+        {"name": "Spice-infused rum", "summary": "Combine 700 ml aged rum (the bar uses Barbados rum) with 2 crushed cinnamon sticks, 1 Tbsp gently crushed allspice berries, 2 whole star anise, 2 strips fresh orange peel, and 4 whole cloves in a sealed container at room temperature. Taste at 12 and 24 hours; strain through a fine mesh filter once warm and rounded without bitterness."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "David Norris", "bar": "Fancypants", "city": "Nashville", "adapted": false},
+      "source_image": "IMG_9117.jpg",
+      "notes": "Holiday punch; glass listed as punch cup or rocks",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "never-fails",
+      "title": "Never Fails",
+      "ingredients": [
+        {"amount": 60, "unit": "oz", "item": "Wheated bourbon", "canonical": "bourbon"},
+        {"amount": 40, "unit": "oz", "item": "Strong-brewed raspberry black tea", "canonical": "raspberry black tea"},
+        {"amount": 30, "unit": "oz", "item": "Fresh pineapple juice", "canonical": "pineapple juice"},
+        {"amount": 20, "unit": "oz", "item": "Fresh lime juice", "canonical": "lime juice"},
+        {"amount": 20, "unit": "oz", "item": "Honey syrup (3:1)", "canonical": "honey syrup"}
+      ],
+      "method": "batch",
+      "method_detail": "Mix everything in a punch bowl and add a large block of ice, or prebatch in a bottle or pitcher and serve over ice",
+      "strain": null,
+      "glassware": "punch cup",
+      "ice": "with ice",
+      "garnish": "Raspberries (if available), lime wheels, pineapple wedges",
+      "tools": ["punch bowl or pitcher"],
+      "preps": [],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Jeff Knott", "bar": "Tartan House", "city": "Louisville", "adapted": false},
+      "source_image": "IMG_9118.jpg",
+      "notes": "Large-format punch; glass listed as punch cup or rocks. Citrus can be adjusted to taste",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "parisian-punch",
+      "title": "Parisian Punch",
+      "ingredients": [
+        {"amount": 750, "unit": "ml", "item": "Gin", "canonical": "gin"},
+        {"amount": 375, "unit": "ml", "item": "Sauternes", "canonical": "sauternes"},
+        {"amount": 8.5, "unit": "oz", "item": "Quick oleo saccharum", "canonical": "quick oleo saccharum", "homemade": true, "made_from": ["sugar", "lemon"]},
+        {"amount": 8.5, "unit": "oz", "item": "Fresh lemon juice", "canonical": "lemon juice"},
+        {"amount": 2, "unit": "oz", "item": "Absinthe verte", "canonical": "absinthe"},
+        {"amount": 500, "unit": "ml", "item": "Chilled sparkling water", "canonical": "soda water"},
+        {"amount": 750, "unit": "ml", "item": "Chilled Champagne", "canonical": "champagne"}
+      ],
+      "method": "batch",
+      "method_detail": "Stir the gin, Sauternes, absinthe, lemon juice, and oleo saccharum in a punch bowl partly filled with large ice cubes; top with the sparkling water and Champagne",
+      "strain": null,
+      "glassware": "punch cup",
+      "ice": "with ice",
+      "garnish": "Lemon slices, fresh thyme",
+      "tools": ["punch bowl", "ladle"],
+      "preps": [
+        {"name": "Quick oleo saccharum", "summary": "Blend 20 g lemon zest (about 8 lemons) with 500 g granulated sugar and 500 g hot water on high for 1 minute, rest 30 minutes at room temperature, then strain through a fine strainer. Use within 2 weeks, refrigerated."}
+      ],
+      "source": {"type": "magazine", "name": "Imbibe", "issue": null, "creator": "Miles Macquarrie", "bar": "Kimball House", "city": "Atlanta", "adapted": false},
+      "source_image": "IMG_9119.jpg",
+      "notes": "Large-format punch based on a French 75",
+      "needs_review": false,
+      "review_notes": []
+    }
+  ]
+}

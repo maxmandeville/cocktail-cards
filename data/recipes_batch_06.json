@@ -1,0 +1,516 @@
+{
+  "recipes": [
+    {
+      "id": "saturday-morning-cartoons",
+      "title": "Saturday Morning Cartoons",
+      "ingredients": [
+        {
+          "amount": 100,
+          "unit": "ml",
+          "item": "Lemon Juice",
+          "canonical": "lemon juice"
+        },
+        {
+          "amount": 100,
+          "unit": "ml",
+          "item": "Earl Grey Syrup",
+          "canonical": "earl grey syrup"
+        },
+        {
+          "amount": 100,
+          "unit": "ml",
+          "item": "Italicus",
+          "canonical": "italicus"
+        },
+        {
+          "amount": 200,
+          "unit": "ml",
+          "item": "Cachaca",
+          "canonical": "cachaca"
+        },
+        {
+          "amount": 200,
+          "unit": "ml",
+          "item": "Fruit Loop Milk",
+          "canonical": "fruit loop cereal milk"
+        }
+      ],
+      "method": "build",
+      "method_detail": "Mix, curdle, strain",
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9057.jpg",
+      "notes": "Batch recipe in ml (milk punch style: curdled, then strained)",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "bitter-death-in-the-afternoon",
+      "title": "Bitter Death in the Afternoon",
+      "ingredients": [
+        {
+          "amount": 30,
+          "unit": "ml",
+          "item": "Simple",
+          "canonical": "simple syrup"
+        },
+        {
+          "amount": 15,
+          "unit": "ml",
+          "item": "Lemon",
+          "canonical": "lemon juice"
+        },
+        {
+          "amount": 15,
+          "unit": "ml",
+          "item": "Absinthe",
+          "canonical": "absinthe"
+        },
+        {
+          "amount": 30,
+          "unit": "ml",
+          "item": "Peychaud's",
+          "canonical": "peychauds bitters"
+        },
+        {
+          "amount": 1,
+          "unit": "count",
+          "item": "Egg White",
+          "canonical": "egg white"
+        },
+        {
+          "amount": 30,
+          "unit": "ml",
+          "item": "Champagne",
+          "canonical": "champagne"
+        },
+        {
+          "amount": null,
+          "unit": "top",
+          "item": "Champagne",
+          "canonical": "champagne"
+        }
+      ],
+      "method": "shake",
+      "method_detail": "Dry shake, then wet shake; Collins glass with 30 ml champagne first, then the cocktail, then more champagne",
+      "strain": null,
+      "glassware": "collins",
+      "ice": null,
+      "garnish": "Straw",
+      "source_image": "IMG_9058.jpg",
+      "notes": "Amounts in ml. The 30 ml champagne in the shaker and the champagne top-up are separate (confirmed)",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "cosmo",
+      "title": "Cosmo",
+      "ingredients": [
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "100% Unsweet Cran",
+          "canonical": "cranberry juice"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Simple",
+          "canonical": "simple syrup"
+        },
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Cointreau",
+          "canonical": "cointreau"
+        },
+        {
+          "amount": 1.5,
+          "unit": "oz",
+          "item": "Citrus Vodka",
+          "canonical": "citrus vodka"
+        }
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Lemon peel",
+      "source_image": "IMG_9059.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "appletini",
+      "title": "Appletini",
+      "ingredients": [
+        {
+          "amount": 2,
+          "unit": "oz",
+          "item": "Calvados",
+          "canonical": "calvados"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Lime",
+          "canonical": "lime juice"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Simple",
+          "canonical": "simple syrup"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Midori",
+          "canonical": "melon liqueur"
+        }
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Lime",
+      "source_image": "IMG_9060.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "philadelphia-fish-house-punch",
+      "title": "Philadelphia Fish House Punch",
+      "ingredients": [
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Lemon Juice",
+          "canonical": "lemon juice"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Black Tea",
+          "canonical": "black tea"
+        },
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Peach Liqueur",
+          "canonical": "peach liqueur"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Simple Syrup",
+          "canonical": "simple syrup"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Barbados Rum",
+          "canonical": "barbados rum"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Cognac",
+          "canonical": "cognac"
+        }
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "tall glass",
+      "ice": "with ice",
+      "garnish": "Thin sliced lemons",
+      "source_image": "IMG_9061.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "man-o-war",
+      "title": "Man O' War",
+      "ingredients": [
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Lemon Juice",
+          "canonical": "lemon juice"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Sweet Vermouth",
+          "canonical": "sweet vermouth"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Dry Curacao",
+          "canonical": "dry curacao"
+        },
+        {
+          "amount": 2,
+          "unit": "oz",
+          "item": "Bourbon",
+          "canonical": "bourbon"
+        }
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Orange peel",
+      "source_image": "IMG_9064.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "yellow-parrot",
+      "title": "Yellow Parrot",
+      "ingredients": [
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Absinthe",
+          "canonical": "absinthe"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Yellow Chartreuse",
+          "canonical": "yellow chartreuse"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Apricot Liqueur",
+          "canonical": "apricot liqueur"
+        }
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Lemon Twist",
+      "source_image": "IMG_9065.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "zombie",
+      "title": "Zombie",
+      "ingredients": [
+        {
+          "amount": 1.5,
+          "unit": "oz",
+          "item": "Jamaican Rum",
+          "canonical": "jamaican rum"
+        },
+        {
+          "amount": 1.5,
+          "unit": "oz",
+          "item": "Puerto Rican Rum",
+          "canonical": "puerto rican rum"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Overproof Rum",
+          "canonical": "overproof rum"
+        },
+        {
+          "amount": 1,
+          "unit": "barspoon",
+          "item": "Pernod",
+          "canonical": "pernod"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Falernum",
+          "canonical": "velvet falernum"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Donn's Mix",
+          "canonical": "donns mix"
+        },
+        {
+          "amount": 2,
+          "unit": "barspoon",
+          "item": "Grenadine",
+          "canonical": "grenadine"
+        },
+        {
+          "amount": 1,
+          "unit": "dash",
+          "item": "Angostura",
+          "canonical": "angostura bitters"
+        }
+      ],
+      "method": "blend",
+      "method_detail": "Blend with 6 oz crushed ice for 5 seconds, then dump",
+      "strain": "dump",
+      "glassware": "chimney",
+      "ice": "crushed",
+      "garnish": "Mint, lime, cherry",
+      "source_image": "IMG_9066.jpg",
+      "notes": "Donn's Mix: 3 cinnamon sticks, 1 cup sugar, 1 cup water, 2 cups GF juice (card footnote)",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "paper-plane",
+      "title": "Paper Plane",
+      "ingredients": [
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Bourbon",
+          "canonical": "bourbon"
+        },
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Aperol",
+          "canonical": "aperol"
+        },
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Amaro Nonino",
+          "canonical": "amaro nonino"
+        },
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Lemon Juice",
+          "canonical": "lemon juice"
+        }
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Lemon peel",
+      "source_image": "IMG_9067.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "dunderstruck",
+      "title": "Dunderstruck",
+      "ingredients": [
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Jamaican Rum",
+          "canonical": "jamaican rum"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Campari",
+          "canonical": "campari"
+        },
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Strawberry Syrup",
+          "canonical": "strawberry syrup"
+        },
+        {
+          "amount": 0.75,
+          "unit": "oz",
+          "item": "Pineapple Juice",
+          "canonical": "pineapple juice"
+        },
+        {
+          "amount": 6,
+          "unit": "dash",
+          "item": "Absinthe",
+          "canonical": "absinthe"
+        }
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": "Pineapple Leaf",
+      "source_image": "IMG_9068.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "la-pistola",
+      "title": "La Pistola",
+      "ingredients": [
+        {
+          "amount": 2,
+          "unit": "oz",
+          "item": "Tequila",
+          "canonical": "tequila"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Licor 43",
+          "canonical": "licor 43"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Coffee Liqueur",
+          "canonical": "coffee liqueur"
+        },
+        {
+          "amount": 4,
+          "unit": "dash",
+          "item": "Orange Bitters",
+          "canonical": "orange bitters"
+        },
+        {
+          "amount": 4,
+          "unit": "dash",
+          "item": "Cocoa Bitters",
+          "canonical": "cocoa bitters"
+        },
+        {
+          "amount": 2,
+          "unit": "dash",
+          "item": "Mezcal",
+          "canonical": "mezcal"
+        }
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": "Orange peel",
+      "source_image": "IMG_9069.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    }
+  ]
+}

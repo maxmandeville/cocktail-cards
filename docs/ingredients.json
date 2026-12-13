@@ -1,0 +1,1438 @@
+{
+ "ingredients": [
+  {
+   "name": "alpine amaro",
+   "category": "amaro",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "amaro",
+   "category": "amaro",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "amaro montenegro",
+   "category": "amaro",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "amaro nonino",
+   "category": "amaro",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "amaro ramazzotti",
+   "category": "amaro",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "aperol",
+   "category": "amaro",
+   "family": null,
+   "recipes": 10
+  },
+  {
+   "name": "averna",
+   "category": "amaro",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "bitter aperitivo",
+   "category": "amaro",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "bitter bianco",
+   "category": "amaro",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "campari",
+   "category": "amaro",
+   "family": null,
+   "recipes": 11
+  },
+  {
+   "name": "cocchi aperitivo rosa",
+   "category": "amaro",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cynar",
+   "category": "amaro",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "fernet",
+   "category": "amaro",
+   "family": null,
+   "recipes": 5
+  },
+  {
+   "name": "fernet menta",
+   "category": "amaro",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "gentian liqueur",
+   "category": "amaro",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "gran classico",
+   "category": "amaro",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "suze",
+   "category": "amaro",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "angostura bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 19
+  },
+  {
+   "name": "chocolate bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cocoa bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "habanero bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "mole bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "olive bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "orange bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 12
+  },
+  {
+   "name": "peychauds bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "rhubarb bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "tiki bitters",
+   "category": "bitters",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "black tea",
+   "category": "coffee & tea",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "chai",
+   "category": "coffee & tea",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cold brew coffee",
+   "category": "coffee & tea",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "espresso",
+   "category": "coffee & tea",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "green tea",
+   "category": "coffee & tea",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "lapsang souchong tea",
+   "category": "coffee & tea",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "raspberry black tea",
+   "category": "coffee & tea",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "butter",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "coconut cream",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "cream of coconut",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "egg",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "egg white",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 8
+  },
+  {
+   "name": "fruit loop cereal milk",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "heavy cream",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "pistachio cream",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "whole milk",
+   "category": "cream & egg",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "amontillado sherry",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "barolo chinato",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "blanc vermouth",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 5
+  },
+  {
+   "name": "chai-infused vermouth",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "chamberyzette",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cocchi americano",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "dry marsala",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "dry vermouth",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 7
+  },
+  {
+   "name": "fino sherry",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "lillet blanc",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "manzanilla sherry",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "pineau des charentes",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "punt e mes",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "ruby port",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "sweet vermouth",
+   "category": "fortified wine",
+   "family": null,
+   "recipes": 13
+  },
+  {
+   "name": "blackberries",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cherries",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cherry tomatoes",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cucumber",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "mint",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "orange",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "passion fruit puree",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "sage",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "shiso",
+   "category": "fruit & herb",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "apple juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "carrot juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "cranberry juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "grapefruit juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "guava puree",
+   "category": "juice",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "lemon juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 42
+  },
+  {
+   "name": "lime juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 31
+  },
+  {
+   "name": "mango puree",
+   "category": "juice",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "orange juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "pear puree",
+   "category": "juice",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "pineapple juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 16
+  },
+  {
+   "name": "pomegranate juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "yuzu juice",
+   "category": "juice",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "allspice dram",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "ancho chile liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "apricot liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "banana liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "becherovka",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "benedictine",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "cherry heering",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "coffee liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "cointreau",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "creme de cassis",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "elderflower liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "frangelico",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "galliano",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "genepy",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "grand marnier",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "green chartreuse",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 6
+  },
+  {
+   "name": "italicus",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "licor 43",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "limoncello",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 5
+  },
+  {
+   "name": "maraschino liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "melon liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "orange curacao",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "peach liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "pernod",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "strega",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "triple sec",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "velvet falernum",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 5
+  },
+  {
+   "name": "white creme de cacao",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "yellow chartreuse",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "yuzu liqueur",
+   "category": "liqueur",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cola",
+   "category": "mixer",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "ginger beer",
+   "category": "mixer",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "soda water",
+   "category": "mixer",
+   "family": null,
+   "recipes": 7
+  },
+  {
+   "name": "water",
+   "category": "mixer",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "olive brine",
+   "category": "pantry",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "olive oil",
+   "category": "pantry",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "pepper",
+   "category": "pantry",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "red wine vinegar",
+   "category": "pantry",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "salt",
+   "category": "pantry",
+   "family": null,
+   "recipes": 5
+  },
+  {
+   "name": "salt solution",
+   "category": "pantry",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "tajin",
+   "category": "pantry",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "white balsamic vinegar",
+   "category": "pantry",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "absinthe",
+   "category": "spirit",
+   "family": "absinthe",
+   "recipes": 8
+  },
+  {
+   "name": "aged gin",
+   "category": "spirit",
+   "family": "gin",
+   "recipes": 1
+  },
+  {
+   "name": "aged rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 6
+  },
+  {
+   "name": "anejo tequila",
+   "category": "spirit",
+   "family": "tequila",
+   "recipes": 1
+  },
+  {
+   "name": "barbados rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 1
+  },
+  {
+   "name": "batavia arrack",
+   "category": "spirit",
+   "family": "arrack",
+   "recipes": 1
+  },
+  {
+   "name": "blackstrap rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 2
+  },
+  {
+   "name": "blanco tequila",
+   "category": "spirit",
+   "family": "tequila",
+   "recipes": 10
+  },
+  {
+   "name": "bourbon",
+   "category": "spirit",
+   "family": "whiskey",
+   "recipes": 9
+  },
+  {
+   "name": "bubblegum rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 1
+  },
+  {
+   "name": "cachaca",
+   "category": "spirit",
+   "family": "cachaca",
+   "recipes": 2
+  },
+  {
+   "name": "calvados",
+   "category": "spirit",
+   "family": "brandy",
+   "recipes": 5
+  },
+  {
+   "name": "citrus vodka",
+   "category": "spirit",
+   "family": "vodka",
+   "recipes": 1
+  },
+  {
+   "name": "cognac",
+   "category": "spirit",
+   "family": "brandy",
+   "recipes": 5
+  },
+  {
+   "name": "dark rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 2
+  },
+  {
+   "name": "gin",
+   "category": "spirit",
+   "family": "gin",
+   "recipes": 19
+  },
+  {
+   "name": "grappa",
+   "category": "spirit",
+   "family": "brandy",
+   "recipes": 1
+  },
+  {
+   "name": "jamaican rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 5
+  },
+  {
+   "name": "mezcal",
+   "category": "spirit",
+   "family": "mezcal",
+   "recipes": 16
+  },
+  {
+   "name": "navy strength rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 1
+  },
+  {
+   "name": "overproof rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 4
+  },
+  {
+   "name": "overproof rye whiskey",
+   "category": "spirit",
+   "family": "whiskey",
+   "recipes": 1
+  },
+  {
+   "name": "pineapple rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 2
+  },
+  {
+   "name": "pisco",
+   "category": "spirit",
+   "family": "brandy",
+   "recipes": 1
+  },
+  {
+   "name": "puerto rican rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 1
+  },
+  {
+   "name": "reposado tequila",
+   "category": "spirit",
+   "family": "tequila",
+   "recipes": 5
+  },
+  {
+   "name": "rhum agricole",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 3
+  },
+  {
+   "name": "rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 4
+  },
+  {
+   "name": "rye whiskey",
+   "category": "spirit",
+   "family": "whiskey",
+   "recipes": 14
+  },
+  {
+   "name": "scotch",
+   "category": "spirit",
+   "family": "whiskey",
+   "recipes": 1
+  },
+  {
+   "name": "shochu",
+   "category": "spirit",
+   "family": "shochu",
+   "recipes": 1
+  },
+  {
+   "name": "spiced rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 1
+  },
+  {
+   "name": "tequila",
+   "category": "spirit",
+   "family": "tequila",
+   "recipes": 2
+  },
+  {
+   "name": "vodka",
+   "category": "spirit",
+   "family": "vodka",
+   "recipes": 5
+  },
+  {
+   "name": "whiskey",
+   "category": "spirit",
+   "family": "whiskey",
+   "recipes": 1
+  },
+  {
+   "name": "white rum",
+   "category": "spirit",
+   "family": "rum",
+   "recipes": 2
+  },
+  {
+   "name": "agave syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "chocolate syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cinnamon syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "coconut syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "cranberry syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "demerara syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "donns mix",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "earl grey syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "ginger syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "grenadine",
+   "category": "syrup",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "guava syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "honey syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 6
+  },
+  {
+   "name": "maple syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 3
+  },
+  {
+   "name": "matcha coconut syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "orange marmalade",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "orgeat",
+   "category": "syrup",
+   "family": null,
+   "recipes": 6
+  },
+  {
+   "name": "pineapple syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "rich simple syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "simple syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 21
+  },
+  {
+   "name": "strawberry syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "sugar",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "vanilla orange cordial",
+   "category": "syrup",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "vanilla syrup",
+   "category": "syrup",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "cava",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "champagne",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 4
+  },
+  {
+   "name": "chardonnay",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "dry riesling",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "ice wine",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "negra modelo",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "prosecco",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "red wine",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 2
+  },
+  {
+   "name": "rose wine",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "sake",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "sauternes",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 1
+  },
+  {
+   "name": "sparkling wine",
+   "category": "wine & beer",
+   "family": null,
+   "recipes": 2
+  }
+ ],
+ "homemade": [
+  {
+   "name": "apricot cheong",
+   "category": "syrup",
+   "made_from": [
+    "apricot",
+    "sugar"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "basil syrup",
+   "category": "syrup",
+   "made_from": [
+    "simple syrup"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "chile-infused tequila",
+   "category": "spirit",
+   "made_from": [
+    "blanco tequila"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "coconut oil-washed mezcal",
+   "category": "spirit",
+   "made_from": [
+    "mezcal"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "coffee-infused bourbon",
+   "category": "spirit",
+   "made_from": [
+    "bourbon"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "cucumber juice",
+   "category": "juice",
+   "made_from": [
+    "cucumber"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "cucumber simple syrup",
+   "category": "syrup",
+   "made_from": [
+    "cucumber juice",
+    "simple syrup"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "cucumber-infused dry vermouth",
+   "category": "fortified wine",
+   "made_from": [
+    "dry vermouth"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "ginger lime syrup",
+   "category": "syrup",
+   "made_from": [
+    "ginger",
+    "lime"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "grenadine",
+   "category": "syrup",
+   "made_from": [
+    "pomegranate juice"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "habanero honey syrup",
+   "category": "syrup",
+   "made_from": [
+    "honey"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "hibiscus-infused aged rum",
+   "category": "spirit",
+   "made_from": [
+    "aged rum"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "mazapan orgeat",
+   "category": "syrup",
+   "made_from": [
+    "almond milk",
+    "sugar",
+    "mazapan"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "olive oil and marjoram-infused vodka",
+   "category": "spirit",
+   "made_from": [
+    "vodka"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "olive oil-washed gin",
+   "category": "spirit",
+   "made_from": [
+    "gin"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "orange habanero tincture",
+   "category": "bitters",
+   "made_from": [
+    "vodka"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "pickled tomatillo brine",
+   "category": "pantry",
+   "made_from": [
+    "tomatillos",
+    "white vinegar"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "pomegranate syrup",
+   "category": "syrup",
+   "made_from": [
+    "pomegranate juice"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "porcini-infused campari",
+   "category": "amaro",
+   "made_from": [
+    "campari"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "quick oleo saccharum",
+   "category": "syrup",
+   "made_from": [
+    "sugar",
+    "lemon"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "salted blood orange foam",
+   "category": "juice",
+   "made_from": [
+    "blood orange juice"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "shiso-infused gin",
+   "category": "spirit",
+   "made_from": [
+    "gin"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "spice-infused rum",
+   "category": "spirit",
+   "made_from": [
+    "aged rum"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "spicy ginger syrup",
+   "category": "syrup",
+   "made_from": [
+    "ginger"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "strawberry-infused tawny port",
+   "category": "fortified wine",
+   "made_from": [
+    "tawny port"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "thyme honey syrup",
+   "category": "syrup",
+   "made_from": [
+    "honey"
+   ],
+   "recipes": 1
+  },
+  {
+   "name": "tomato mix",
+   "category": "juice",
+   "made_from": [
+    "tomato juice"
+   ],
+   "recipes": 1
+  }
+ ],
+ "assume_on_hand": [
+  "pepper",
+  "salt",
+  "sugar",
+  "water"
+ ],
+ "generic_spirits": [
+  "gin",
+  "rum",
+  "tequila",
+  "vodka",
+  "whiskey"
+ ],
+ "any_amaro": [
+  "alpine amaro",
+  "amaro"
+ ],
+ "substitute_groups": [
+  [
+   "absinthe",
+   "pernod"
+  ],
+  [
+   "chocolate bitters",
+   "cocoa bitters"
+  ],
+  [
+   "cointreau",
+   "grand marnier",
+   "orange curacao",
+   "triple sec"
+  ],
+  [
+   "cava",
+   "champagne",
+   "prosecco",
+   "sparkling wine"
+  ],
+  [
+   "gentian liqueur",
+   "suze"
+  ],
+  [
+   "fino sherry",
+   "manzanilla sherry"
+  ],
+  [
+   "coconut cream",
+   "cream of coconut"
+  ]
+ ]
+}

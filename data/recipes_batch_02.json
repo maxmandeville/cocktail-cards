@@ -1,0 +1,294 @@
+{
+  "recipes": [
+    {
+      "id": "dupree",
+      "title": "Dupree",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Gin", "canonical": "gin"},
+        {"amount": 0.5, "unit": "oz", "item": "St. Germain", "canonical": "elderflower liqueur"},
+        {"amount": 0.5, "unit": "oz", "item": "Aperol", "canonical": "aperol"},
+        {"amount": null, "unit": "rinse", "item": "Absinthe", "canonical": "absinthe"}
+      ],
+      "method": "stir",
+      "method_detail": "Absinthe rinse on the glass",
+      "strain": "single",
+      "glassware": "nick & nora",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_8996.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "roku-negroni",
+      "title": "Roku Negroni",
+      "ingredients": [
+        {"amount": 0.75, "unit": "oz", "item": "Ice Wine", "canonical": "ice wine"},
+        {"amount": 0.25, "unit": "oz", "item": "Red Wine Vinegar", "canonical": "red wine vinegar"},
+        {"amount": 0.5, "unit": "oz", "item": "Bitter Bianco", "canonical": "bitter bianco"},
+        {"amount": 1.5, "unit": "oz", "item": "Roku Gin", "canonical": "gin"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Lemon peel",
+      "source_image": "IMG_8997.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "victim-of-circumstance",
+      "title": "Victim of Circumstance",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Bottled in Bond Bourbon", "canonical": "bourbon"},
+        {"amount": 0.75, "unit": "oz", "item": "Becherovka", "canonical": "becherovka"},
+        {"amount": 0.75, "unit": "oz", "item": "Dry Riesling", "canonical": "dry riesling"},
+        {"amount": 0.5, "unit": "oz", "item": "Banana Liqueur", "canonical": "banana liqueur"},
+        {"amount": 12, "unit": "dash", "item": "Chocolate Bitters", "canonical": "chocolate bitters"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": null,
+      "source_image": "IMG_8998.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "late-shift",
+      "title": "Late Shift",
+      "title_invented": true,
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Espresso", "canonical": "espresso"},
+        {"amount": 0.75, "unit": "oz", "item": "Licor 43", "canonical": "licor 43"},
+        {"amount": 0.75, "unit": "oz", "item": "Brugal Anejo", "canonical": "aged rum"},
+        {"amount": 0.75, "unit": "oz", "item": "Gran Classico", "canonical": "gran classico"},
+        {"amount": 0.25, "unit": "oz", "item": "Grand Marnier", "canonical": "grand marnier"},
+        {"amount": 2, "unit": "dash", "item": "Orange Bitters", "canonical": "orange bitters"},
+        {"amount": 1, "unit": "oz", "item": "Batavia Arrack", "canonical": "batavia arrack"}
+      ],
+      "method": "stir",
+      "method_detail": "Stir and strain; no garnish",
+      "strain": "single",
+      "glassware": "nick & nora",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_8999.jpg",
+      "notes": "Card has no title; the name was made up for this collection. It carries a note 'TOTAL 5 oz?' (the liquid ingredients do sum to 5.0 oz). Method, glass and garnish were supplied by Max, not on the card",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "bubblegum-daiquiri",
+      "title": "Bubblegum Daiquiri",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Bubblegum Rum", "canonical": "bubblegum rum"},
+        {"amount": 0.75, "unit": "oz", "item": "Galliano", "canonical": "galliano"},
+        {"amount": 0.75, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 2, "unit": "dash", "item": "Salt Solution", "canonical": "salt solution"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9001.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "pina-verde",
+      "title": "Piña Verde",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Green Chartreuse", "canonical": "green chartreuse"},
+        {"amount": 1.5, "unit": "oz", "item": "Pineapple Juice", "canonical": "pineapple juice"},
+        {"amount": 0.75, "unit": "oz", "item": "Coconut Cream", "canonical": "coconut cream"},
+        {"amount": 0.5, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"}
+      ],
+      "method": "whip shake",
+      "method_detail": null,
+      "strain": null,
+      "glassware": "highball",
+      "ice": "crushed",
+      "garnish": "Mint",
+      "source_image": "IMG_9002.jpg",
+      "notes": "Glass not on the card; suggested from the drink's style and volume",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "mata-hari",
+      "title": "Mata Hari",
+      "ingredients": [
+        {"amount": 1.25, "unit": "oz", "item": "Cognac", "canonical": "cognac"},
+        {"amount": 1, "unit": "oz", "item": "Chai-infused Vermouth", "canonical": "chai-infused vermouth"},
+        {"amount": 0.75, "unit": "oz", "item": "Pomegranate Juice", "canonical": "pomegranate juice"},
+        {"amount": 0.75, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Simple Syrup", "canonical": "simple syrup"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9003.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "pumpernickel",
+      "title": "Pumpernickel",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 0.75, "unit": "oz", "item": "Punt e Mes", "canonical": "punt e mes"},
+        {"amount": 0.75, "unit": "oz", "item": "Ramazzotti", "canonical": "amaro ramazzotti"},
+        {"amount": 7, "unit": "dash", "item": "Angostura Bitters", "canonical": "angostura bitters"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "up",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9004.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "the-washington-apple",
+      "title": "The Washington Apple",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 1, "unit": "oz", "item": "Granny Smith Juice", "canonical": "apple juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Cranberry Syrup", "canonical": "cranberry syrup"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Apple Slice",
+      "source_image": "IMG_9005.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "the-too-soon",
+      "title": "The Too Soon",
+      "ingredients": [
+        {"amount": 2, "unit": "slice", "item": "Orange Slices", "canonical": "orange"},
+        {"amount": 1, "unit": "oz", "item": "Gin", "canonical": "gin"},
+        {"amount": 1, "unit": "oz", "item": "Cynar", "canonical": "cynar"},
+        {"amount": 0.75, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Simple", "canonical": "simple syrup"}
+      ],
+      "method": "shake",
+      "method_detail": "Muddle orange slices first",
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Orange peel",
+      "source_image": "IMG_9006.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "golden-ghost",
+      "title": "Golden Ghost",
+      "ingredients": [
+        {"amount": 0.75, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 0.75, "unit": "oz", "item": "Tequila", "canonical": "tequila"},
+        {"amount": 0.75, "unit": "oz", "item": "White Creme de Cacao", "canonical": "white creme de cacao"},
+        {"amount": 0.75, "unit": "oz", "item": "Genepy", "canonical": "genepy"},
+        {"amount": 1, "unit": "dash", "item": "Orange Bitters", "canonical": "orange bitters"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "up",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9007.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "cherry-coke-slushie",
+      "title": "Cherry Coke Slushie",
+      "ingredients": [
+        {"amount": 1, "unit": "can", "item": "Coke (frozen into ice cubes)", "canonical": "cola"},
+        {"amount": 7, "unit": "count", "item": "Frozen Cherries", "canonical": "cherries"},
+        {"amount": 4, "unit": "oz", "item": "Fernet", "canonical": "fernet"},
+        {"amount": 0.5, "unit": "oz", "item": "Vanilla Syrup", "canonical": "vanilla syrup"}
+      ],
+      "method": "blend",
+      "method_detail": "Coke is frozen into ice cubes first",
+      "strain": null,
+      "glassware": "collins",
+      "ice": null,
+      "garnish": "Cherry",
+      "source_image": "IMG_9008.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "matcha-sour",
+      "title": "Matcha Sour",
+      "ingredients": [
+        {"amount": 1, "unit": "count", "item": "Egg White", "canonical": "egg white"},
+        {"amount": 0.75, "unit": "oz", "item": "Matcha/Coconut Syrup", "canonical": "matcha coconut syrup"},
+        {"amount": 1, "unit": "oz", "item": "Lemon", "canonical": "lemon juice"},
+        {"amount": 1, "unit": "oz", "item": "Sake", "canonical": "sake"},
+        {"amount": 1, "unit": "oz", "item": "Gin", "canonical": "gin"}
+      ],
+      "method": "shake",
+      "method_detail": "Dry shake, then wet shake",
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Matcha powder or black sesame",
+      "source_image": "IMG_9009.jpg",
+      "notes": "Footnote: syrup is matcha and coconut water",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "hoodwinked",
+      "title": "Hoodwinked",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 0.5, "unit": "oz", "item": "Aperol", "canonical": "aperol"},
+        {"amount": 0.5, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 1.75, "unit": "oz", "item": "Pineapple Juice", "canonical": "pineapple juice"},
+        {"amount": 0.25, "unit": "oz", "item": "Simple", "canonical": "simple syrup"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": "Pineapple Wedge",
+      "source_image": "IMG_9010.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    }
+  ]
+}

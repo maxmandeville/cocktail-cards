@@ -1,0 +1,361 @@
+{
+  "recipes": [
+    {
+      "id": "wicked-behavior",
+      "title": "Wicked Behavior",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Bourbon", "canonical": "bourbon"},
+        {"amount": 0.75, "unit": "oz", "item": "Pineapple", "canonical": "pineapple juice"},
+        {"amount": 0.25, "unit": "oz", "item": "Elderflower Liqueur", "canonical": "elderflower liqueur"},
+        {"amount": 0.25, "unit": "oz", "item": "Aperol", "canonical": "aperol"},
+        {"amount": 0.25, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 0.25, "unit": "oz", "item": "Honey Syrup", "canonical": "honey syrup"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "coupe",
+      "ice": null,
+      "garnish": "Lemon Peel",
+      "source_image": "IMG_9011.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "oaxacan-on-broken-glass",
+      "title": "Oaxacan on Broken Glass",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 0.5, "unit": "oz", "item": "Ancho Reyes", "canonical": "ancho chile liqueur"},
+        {"amount": 0.75, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Simple", "canonical": "simple syrup"},
+        {"amount": 4, "unit": "dash", "item": "Angostura Bitters", "canonical": "angostura bitters"},
+        {"amount": 2, "unit": "dash", "item": "Habanero Bitters", "canonical": "habanero bitters"}
+      ],
+      "method": "shake",
+      "method_detail": "Dump (unstrained) into the glass",
+      "strain": "dump",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": "Burnt Rosemary or Orange Peel",
+      "source_image": "IMG_9012.jpg",
+      "notes": "Glass not on the card; suggested from the drink's style and volume",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "hundred-acre-wood",
+      "title": "Hundred Acre Wood",
+      "ingredients": [
+        {"amount": 3, "unit": "oz", "item": "Lapsang Souchong Tea (chilled)", "canonical": "lapsang souchong tea"},
+        {"amount": 1, "unit": "oz", "item": "Pineapple Juice", "canonical": "pineapple juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Honey Syrup", "canonical": "honey syrup"},
+        {"amount": 0.5, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Coconut Cream", "canonical": "coconut cream"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Pineapple Leaf",
+      "source_image": "IMG_9013.jpg",
+      "notes": "Non-alcoholic cocktail; the base is chilled lapsang souchong tea",
+      "non_alcoholic": true,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "chartreuse-swizzle",
+      "title": "Chartreuse Swizzle",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Green Chartreuse", "canonical": "green chartreuse"},
+        {"amount": 1, "unit": "oz", "item": "Pineapple Juice", "canonical": "pineapple juice"},
+        {"amount": 0.75, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Velvet Falernum", "canonical": "velvet falernum"}
+      ],
+      "method": "swizzle",
+      "method_detail": "Tall glass with crushed ice, swizzle, then top with more crushed ice",
+      "strain": null,
+      "glassware": "tall glass",
+      "ice": "crushed",
+      "garnish": "Mint or Cherry",
+      "source_image": "IMG_9014.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "bitter-giuseppe",
+      "title": "Bitter Giuseppe",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Cynar", "canonical": "cynar"},
+        {"amount": 1, "unit": "oz", "item": "Sweet Vermouth", "canonical": "sweet vermouth"},
+        {"amount": 0.25, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 6, "unit": "dash", "item": "Orange Bitters", "canonical": "orange bitters"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Orange Peel",
+      "source_image": "IMG_9015.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "snowcap",
+      "title": "Snowcap",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Whiskey", "canonical": "whiskey"},
+        {"amount": 0.75, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Maple Syrup", "canonical": "maple syrup"},
+        {"amount": 0.5, "unit": "oz", "item": "Strong Chai", "canonical": "chai"},
+        {"amount": 1, "unit": "count", "item": "Egg White", "canonical": "egg white"},
+        {"amount": 2, "unit": "dash", "item": "Orange Bitters", "canonical": "orange bitters"}
+      ],
+      "method": "shake",
+      "method_detail": "Dry shake, then shake with ice",
+      "strain": "double",
+      "glassware": "coupe",
+      "ice": null,
+      "garnish": "Chai Spice",
+      "source_image": "IMG_9016.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "saturn",
+      "title": "Saturn",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Gin", "canonical": "gin"},
+        {"amount": 0.5, "unit": "oz", "item": "Lemon", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Orgeat", "canonical": "orgeat"},
+        {"amount": 0.25, "unit": "oz", "item": "Passion Fruit Puree", "canonical": "passion fruit puree"},
+        {"amount": 0.25, "unit": "oz", "item": "Velvet Falernum", "canonical": "velvet falernum"}
+      ],
+      "method": "blend",
+      "method_detail": "Blend with ice, then pour",
+      "strain": null,
+      "glassware": "rocks",
+      "ice": "crushed",
+      "garnish": "Flag",
+      "source_image": "IMG_9017.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "black-manhattan",
+      "title": "Black Manhattan",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 1, "unit": "oz", "item": "Averna", "canonical": "averna"},
+        {"amount": 1, "unit": "dash", "item": "Angostura Bitters", "canonical": "angostura bitters"},
+        {"amount": 1, "unit": "dash", "item": "Orange Bitters", "canonical": "orange bitters"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "coupe",
+      "ice": null,
+      "garnish": "Cherry",
+      "source_image": "IMG_9018.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "carajo",
+      "title": "Carajo",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Espresso", "canonical": "espresso"},
+        {"amount": 1.5, "unit": "oz", "item": "Licor 43", "canonical": "licor 43"},
+        {"amount": 0.75, "unit": "oz", "item": "Mezcal", "canonical": "mezcal"},
+        {"amount": 0.75, "unit": "oz", "item": "Amaro Montenegro", "canonical": "amaro montenegro"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": null,
+      "source_image": "IMG_9019.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "old-pal-2",
+      "title": "Old Pal #2",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 0.75, "unit": "oz", "item": "Dry Vermouth", "canonical": "dry vermouth"},
+        {"amount": 0.5, "unit": "oz", "item": "Barolo Chinato", "canonical": "barolo chinato"},
+        {"amount": 0.25, "unit": "oz", "item": "Campari", "canonical": "campari"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9020.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "guava-face",
+      "title": "Guava Face",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Reposado Tequila", "canonical": "reposado tequila"},
+        {"amount": 0.5, "unit": "oz", "item": "Pineapple Rum", "canonical": "pineapple rum"},
+        {"amount": 0.5, "unit": "oz", "item": "Pineapple Juice", "canonical": "pineapple juice"},
+        {"amount": 0.25, "unit": "oz", "item": "Aperol", "canonical": "aperol"},
+        {"amount": 0.75, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.75, "unit": "oz", "item": "Guava Syrup", "canonical": "guava syrup"},
+        {"amount": null, "unit": "top", "item": "Rose", "canonical": "rose wine"}
+      ],
+      "method": "shake",
+      "method_detail": "Top with rose",
+      "strain": "double",
+      "glassware": "coupe",
+      "ice": null,
+      "garnish": "Lime Wheel",
+      "source_image": "IMG_9021.jpg",
+      "notes": "Glass not on the card; suggested from the drink's style and volume",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "new-york-sour",
+      "title": "New York Sour",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 0.5, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Simple Syrup", "canonical": "simple syrup"},
+        {"amount": 0.5, "unit": "oz", "item": "Red Wine", "canonical": "red wine"}
+      ],
+      "method": "shake",
+      "method_detail": "Float red wine on top",
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9022.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "jungle-bird",
+      "title": "Jungle Bird",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Blackstrap Rum", "canonical": "blackstrap rum"},
+        {"amount": 0.75, "unit": "oz", "item": "Campari", "canonical": "campari"},
+        {"amount": 0.5, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Simple Syrup", "canonical": "simple syrup"},
+        {"amount": 1.5, "unit": "oz", "item": "Pineapple Juice", "canonical": "pineapple juice"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "with ice",
+      "garnish": null,
+      "source_image": "IMG_9023.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "damned-fine-coffee-martini",
+      "title": "Damned Fine Coffee Martini",
+      "ingredients": [
+        {"amount": 1, "unit": "oz", "item": "Spiced Rum", "canonical": "spiced rum"},
+        {"amount": 1, "unit": "oz", "item": "Cold Brew", "canonical": "cold brew coffee"},
+        {"amount": 0.5, "unit": "oz", "item": "Fernet", "canonical": "fernet"},
+        {"amount": 0.5, "unit": "oz", "item": "Grand Marnier", "canonical": "grand marnier"},
+        {"amount": 0.25, "unit": "oz", "item": "Orgeat", "canonical": "orgeat"}
+      ],
+      "method": "shake",
+      "method_detail": null,
+      "strain": "double",
+      "glassware": "up",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9024.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "greenpoint",
+      "title": "Greenpoint",
+      "ingredients": [
+        {"amount": 2, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 1, "unit": "oz", "item": "Vermouth (Punt e Mes)", "canonical": "punt e mes"},
+        {"amount": 0.5, "unit": "oz", "item": "Yellow Chartreuse", "canonical": "yellow chartreuse"},
+        {"amount": 1, "unit": "dash", "item": "Angostura", "canonical": "angostura bitters"}
+      ],
+      "method": "stir",
+      "method_detail": null,
+      "strain": "single",
+      "glassware": "up",
+      "ice": null,
+      "garnish": "Orange Twist",
+      "source_image": "IMG_9025.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "excelsior-pass",
+      "title": "Excelsior Pass",
+      "ingredients": [
+        {"amount": 1.5, "unit": "oz", "item": "Rye", "canonical": "rye whiskey"},
+        {"amount": 0.5, "unit": "oz", "item": "Licor 43", "canonical": "licor 43"},
+        {"amount": 0.75, "unit": "oz", "item": "Demerara Syrup", "canonical": "demerara syrup"},
+        {"amount": 0.75, "unit": "oz", "item": "Lemon Juice", "canonical": "lemon juice"},
+        {"amount": 1, "unit": "count", "item": "Egg White", "canonical": "egg white"},
+        {"amount": 1, "unit": "oz", "item": "Garnacha or other red wine, floated", "canonical": "red wine"}
+      ],
+      "method": "shake",
+      "method_detail": "Dry shake, then wet shake; float garnacha on top",
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": null,
+      "source_image": "IMG_9026.jpg",
+      "notes": "Float is 1 oz Garnacha or another red wine (confirmed)",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "industry-sour",
+      "title": "Industry Sour",
+      "ingredients": [
+        {"amount": 0.75, "unit": "oz", "item": "Fernet Branca", "canonical": "fernet"},
+        {"amount": 0.75, "unit": "oz", "item": "Green Chartreuse", "canonical": "green chartreuse"},
+        {"amount": 0.75, "unit": "oz", "item": "Lime Juice", "canonical": "lime juice"},
+        {"amount": 0.5, "unit": "oz", "item": "Rich Simple", "canonical": "rich simple syrup"},
+        {"amount": 0.5, "unit": "oz", "item": "Egg White", "canonical": "egg white"}
+      ],
+      "method": "shake",
+      "method_detail": "Dry shake, then wet shake",
+      "strain": "single",
+      "glassware": "up",
+      "ice": null,
+      "garnish": null,
+      "source_image": "IMG_9027.jpg",
+      "notes": null,
+      "needs_review": false,
+      "review_notes": []
+    }
+  ]
+}
