@@ -1,0 +1,143 @@
+{
+  "recipes": [
+    {
+      "id": "flannel-shirt",
+      "title": "Flannel Shirt",
+      "ingredients": [
+        {
+          "amount": 1.75,
+          "unit": "oz",
+          "item": "Scotch whisky",
+          "canonical": "scotch"
+        },
+        {
+          "amount": 1.5,
+          "unit": "oz",
+          "item": "Fresh apple cider",
+          "canonical": "apple cider"
+        },
+        {
+          "amount": 0.5,
+          "unit": "oz",
+          "item": "Averna amaro",
+          "canonical": "averna"
+        },
+        {
+          "amount": 0.25,
+          "unit": "oz",
+          "item": "Fresh lemon juice",
+          "canonical": "lemon juice"
+        },
+        {
+          "amount": 5,
+          "unit": "ml",
+          "item": "2:1 brown sugar syrup",
+          "canonical": "brown sugar syrup",
+          "homemade": true,
+          "made_from": [
+            "sugar"
+          ]
+        },
+        {
+          "amount": 2.5,
+          "unit": "ml",
+          "item": "Allspice dram",
+          "canonical": "allspice dram"
+        },
+        {
+          "amount": 2,
+          "unit": "dash",
+          "item": "Angostura bitters",
+          "canonical": "angostura bitters"
+        }
+      ],
+      "method": "shake",
+      "method_detail": "Shake with ice and strain over fresh ice into the glass of your choice",
+      "strain": "single",
+      "glassware": null,
+      "ice": "with ice",
+      "garnish": "Orange twist or apple slice",
+      "tools": [
+        "shaker",
+        "strainer"
+      ],
+      "preps": [
+        {
+          "name": "2:1 brown sugar syrup",
+          "summary": "Dissolve 2 parts brown sugar in 1 part water, warming gently if needed, and cool."
+        }
+      ],
+      "source": {
+        "type": "web",
+        "name": "jeffreymorgenthaler.com",
+        "issue": null,
+        "creator": null,
+        "bar": null,
+        "city": null,
+        "adapted": false
+      },
+      "source_image": null,
+      "notes": "Printed courtesy of jeffreymorgenthaler.com. The ingredient list says brown sugar syrup but the method calls it Demerara syrup. The page does not name a glass. The syrup summary is a general 2:1 description, not the page's own method",
+      "needs_review": false,
+      "review_notes": []
+    },
+    {
+      "id": "negroni-svegliato",
+      "title": "Negroni Svegliato",
+      "ingredients": [
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "London dry gin",
+          "canonical": "gin"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Campari",
+          "canonical": "campari"
+        },
+        {
+          "amount": 1,
+          "unit": "oz",
+          "item": "Coffee-brewed sweet vermouth (Cicala uses Cocchi Vermouth di Torino)",
+          "canonical": "coffee-brewed sweet vermouth",
+          "homemade": true,
+          "made_from": [
+            "sweet vermouth"
+          ]
+        }
+      ],
+      "method": "stir",
+      "method_detail": "Stir with ice, strain over a large cube, and express an orange twist over the glass",
+      "strain": "single",
+      "glassware": "rocks",
+      "ice": "big cube",
+      "garnish": "Orange twist, expressed",
+      "tools": [
+        "mixing glass",
+        "barspoon",
+        "strainer"
+      ],
+      "preps": [
+        {
+          "name": "Coffee-brewed sweet vermouth",
+          "summary": "Brew 25 g of espresso-roast coffee using 240 ml of sweet vermouth in place of the water. Any brewing method works (moka pot, French press, pour-over, or drip)."
+        }
+      ],
+      "source": {
+        "type": "web",
+        "name": null,
+        "issue": null,
+        "creator": null,
+        "bar": "Cicala",
+        "city": "Philadelphia",
+        "adapted": false
+      },
+      "source_image": null,
+      "notes": "Also titled A Coffee Negroni. The publication was not stated in the pasted text",
+      "needs_review": false,
+      "review_notes": []
+    }
+  ]
+}

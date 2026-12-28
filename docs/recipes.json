@@ -1,5 +1,5 @@
 {
- "count": 130,
+ "count": 173,
  "recipes": [
   {
    "id": "12-mile-limit",
@@ -233,6 +233,134 @@
    "review_notes": []
   },
   {
+   "id": "americano",
+   "title": "Americano",
+   "ingredients": [
+    {
+     "amount": 1.5,
+     "unit": "oz",
+     "item": "Campari",
+     "canonical": "campari",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1.5,
+     "unit": "oz",
+     "item": "Sweet vermouth",
+     "canonical": "sweet vermouth",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": null,
+     "unit": "top",
+     "item": "Soda water",
+     "canonical": "soda water",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Build over ice and top with soda",
+   "strain": null,
+   "glassware": "highball",
+   "ice": "with ice",
+   "garnish": "Orange slice",
+   "notes": null,
+   "tools": [],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "bitter",
+    "built",
+    "long-drink"
+   ],
+   "base_spirits": [
+    "campari"
+   ],
+   "spirits": [],
+   "non_alcoholic": false,
+   "total_oz": 3.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "aperol-spritz",
+   "title": "Aperol Spritz",
+   "ingredients": [
+    {
+     "amount": 3,
+     "unit": "oz",
+     "item": "Prosecco",
+     "canonical": "prosecco",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Aperol",
+     "canonical": "aperol",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Soda water",
+     "canonical": "soda water",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Build over ice, adding the prosecco first",
+   "strain": null,
+   "glassware": "wine glass",
+   "ice": "with ice",
+   "garnish": "Orange slice",
+   "notes": null,
+   "tools": [],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "bitter",
+    "built",
+    "long-drink"
+   ],
+   "base_spirits": [
+    "prosecco"
+   ],
+   "spirits": [],
+   "non_alcoholic": false,
+   "total_oz": 6.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "appletini",
    "title": "Appletini",
    "ingredients": [
@@ -384,6 +512,152 @@
    ],
    "non_alcoholic": false,
    "total_oz": 22.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "aviation",
+   "title": "Aviation",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Maraschino liqueur",
+     "canonical": "maraschino liqueur",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.25,
+     "unit": "oz",
+     "item": "Creme de violette",
+     "canonical": "creme de violette",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Cherry",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "bees-knees",
+   "title": "Bee's Knees",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Honey syrup",
+     "canonical": "honey syrup",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Lemon twist",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
    "needs_review": false,
    "review_notes": []
   },
@@ -793,6 +1067,252 @@
    "review_notes": []
   },
   {
+   "id": "blood-and-sand",
+   "title": "Blood and Sand",
+   "ingredients": [
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Scotch",
+     "canonical": "scotch",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Cherry Heering",
+     "canonical": "cherry heering",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Sweet vermouth",
+     "canonical": "sweet vermouth",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Orange juice",
+     "canonical": "orange juice",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Orange peel",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "bloody-mary",
+   "title": "Bloody Mary",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Vodka",
+     "canonical": "vodka",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 4,
+     "unit": "oz",
+     "item": "Tomato juice",
+     "canonical": "tomato juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "dash",
+     "item": "Worcestershire sauce",
+     "canonical": "worcestershire sauce",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "dash",
+     "item": "Hot sauce",
+     "canonical": "hot sauce",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "pinch",
+     "item": "Salt",
+     "canonical": "salt",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "pinch",
+     "item": "Black pepper",
+     "canonical": "pepper",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Roll between two tins with ice, then pour into a glass filled with ice",
+   "strain": null,
+   "glassware": "highball",
+   "ice": "with ice",
+   "garnish": "Celery stalk and lemon wedge",
+   "notes": null,
+   "tools": [
+    "shaker"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "built",
+    "long-drink"
+   ],
+   "base_spirits": [
+    "vodka"
+   ],
+   "spirits": [
+    "vodka"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 6.62,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "boulevardier",
+   "title": "Boulevardier",
+   "ingredients": [
+    {
+     "amount": 1.5,
+     "unit": "oz",
+     "item": "Bourbon",
+     "canonical": "bourbon",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Campari",
+     "canonical": "campari",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Sweet vermouth",
+     "canonical": "sweet vermouth",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Stir with ice and strain over a large cube",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "big cube",
+   "garnish": "Orange peel",
+   "notes": null,
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "bitter",
+    "on-the-rocks",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "breakfast-italiano",
    "title": "Breakfast Italiano",
    "ingredients": [
@@ -1019,6 +1539,74 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.56,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "caipirinha",
+   "title": "Caipirinha",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Cachaca",
+     "canonical": "cachaca",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "count",
+     "item": "Lime, cut into wedges",
+     "canonical": "lime",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "barspoon",
+     "item": "Sugar",
+     "canonical": "sugar",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Muddle the lime with the sugar in the glass, add cachaca and crushed ice, and stir",
+   "strain": null,
+   "glassware": "rocks",
+   "ice": "crushed",
+   "garnish": null,
+   "notes": null,
+   "tools": [
+    "muddler",
+    "barspoon"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "built",
+    "on-the-rocks"
+   ],
+   "base_spirits": [
+    "cachaca"
+   ],
+   "spirits": [
+    "cachaca"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 2.34,
    "needs_review": false,
    "review_notes": []
   },
@@ -1501,6 +2089,92 @@
    "review_notes": []
   },
   {
+   "id": "clover-club",
+   "title": "Clover Club",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Dry vermouth",
+     "canonical": "dry vermouth",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Raspberry syrup",
+     "canonical": "raspberry syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "count",
+     "item": "Egg white",
+     "canonical": "egg white",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Dry shake, then shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Raspberries",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "foamy",
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.75,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "club-spritz-2",
    "title": "Club Spritz #2",
    "ingredients": [
@@ -1937,6 +2611,75 @@
    "review_notes": []
   },
   {
+   "id": "daiquiri",
+   "title": "Daiquiri",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "White rum",
+     "canonical": "white rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Lime wheel",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "rum"
+   ],
+   "spirits": [
+    "rum"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.75,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "damned-fine-coffee-martini",
    "title": "Damned Fine Coffee Martini",
    "ingredients": [
@@ -2018,6 +2761,71 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.25,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "dark-n-stormy",
+   "title": "Dark 'n' Stormy",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Dark rum",
+     "canonical": "dark rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": null,
+     "unit": "top",
+     "item": "Ginger beer (about 4 oz)",
+     "canonical": "ginger beer",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Build over ice, topping with ginger beer and floating the rum if you like",
+   "strain": null,
+   "glassware": "highball",
+   "ice": "with ice",
+   "garnish": "Lime wedge",
+   "notes": null,
+   "tools": [],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "built",
+    "long-drink"
+   ],
+   "base_spirits": [
+    "rum"
+   ],
+   "spirits": [
+    "rum"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 2.5,
    "needs_review": false,
    "review_notes": []
   },
@@ -2415,6 +3223,76 @@
    "review_notes": []
   },
   {
+   "id": "dry-martini",
+   "title": "Dry Martini",
+   "ingredients": [
+    {
+     "amount": 2.5,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Dry vermouth",
+     "canonical": "dry vermouth",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "dash",
+     "item": "Orange bitters",
+     "canonical": "orange bitters",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Stir with ice until very cold and strain into a chilled glass",
+   "strain": "single",
+   "glassware": "up",
+   "ice": null,
+   "garnish": "Lemon twist",
+   "notes": "An olive is the other classic garnish",
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.03,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "dunderstruck",
    "title": "Dunderstruck",
    "ingredients": [
@@ -2571,6 +3449,83 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "espresso-martini",
+   "title": "Espresso Martini",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Vodka",
+     "canonical": "vodka",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Coffee liqueur",
+     "canonical": "coffee liqueur",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Espresso",
+     "canonical": "espresso",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.25,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake hard with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Three coffee beans",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "coffee",
+    "served-up",
+    "shaken"
+   ],
+   "base_spirits": [
+    "vodka"
+   ],
+   "spirits": [
+    "vodka"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.75,
    "needs_review": false,
    "review_notes": []
   },
@@ -2876,6 +3831,192 @@
    "review_notes": []
   },
   {
+   "id": "flannel-shirt",
+   "title": "Flannel Shirt",
+   "ingredients": [
+    {
+     "amount": 1.75,
+     "unit": "oz",
+     "item": "Scotch whisky",
+     "canonical": "scotch",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1.5,
+     "unit": "oz",
+     "item": "Fresh apple cider",
+     "canonical": "apple cider",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Averna amaro",
+     "canonical": "averna",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.25,
+     "unit": "oz",
+     "item": "Fresh lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 5,
+     "unit": "ml",
+     "item": "2:1 brown sugar syrup",
+     "canonical": "brown sugar syrup",
+     "homemade": true,
+     "made_from": [
+      "sugar"
+     ]
+    },
+    {
+     "amount": 2.5,
+     "unit": "ml",
+     "item": "Allspice dram",
+     "canonical": "allspice dram",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "dash",
+     "item": "Angostura bitters",
+     "canonical": "angostura bitters",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and strain over fresh ice into the glass of your choice",
+   "strain": "single",
+   "glassware": null,
+   "ice": "with ice",
+   "garnish": "Orange twist or apple slice",
+   "notes": "Printed courtesy of jeffreymorgenthaler.com. The ingredient list says brown sugar syrup but the method calls it Demerara syrup. The page does not name a glass. The syrup summary is a general 2:1 description, not the page's own method",
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [
+    {
+     "name": "2:1 brown sugar syrup",
+     "summary": "Dissolve 2 parts brown sugar in 1 part water, warming gently if needed, and cool."
+    }
+   ],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "web",
+    "name": "jeffreymorgenthaler.com",
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "bitter",
+    "needs-prep",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 4.31,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "french-75",
+   "title": "French 75",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": null,
+     "unit": "top",
+     "item": "Chilled champagne (about 3 oz)",
+     "canonical": "champagne",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake the first three ingredients with ice, strain into a flute, and top with champagne",
+   "strain": "single",
+   "glassware": "flute",
+   "ice": null,
+   "garnish": "Lemon twist",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 2.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "frenchie",
    "title": "Frenchie",
    "ingredients": [
@@ -3065,6 +4206,144 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.75,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "gimlet",
+   "title": "Gimlet",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Lime wheel",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "gold-rush",
+   "title": "Gold Rush",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Bourbon",
+     "canonical": "bourbon",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Honey syrup",
+     "canonical": "honey syrup",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and strain over a large cube",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "big cube",
+   "garnish": "Lemon twist",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "on-the-rocks",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
    "needs_review": false,
    "review_notes": []
   },
@@ -3403,6 +4682,83 @@
    "review_notes": []
   },
   {
+   "id": "hemingway-daiquiri",
+   "title": "Hemingway Daiquiri",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "White rum",
+     "canonical": "white rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Grapefruit juice",
+     "canonical": "grapefruit juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.25,
+     "unit": "oz",
+     "item": "Maraschino liqueur",
+     "canonical": "maraschino liqueur",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Lime wheel",
+   "notes": "Also known as the Papa Doble",
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "rum"
+   ],
+   "spirits": [
+    "rum"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "hoodwinked",
    "title": "Hoodwinked",
    "ingredients": [
@@ -3639,6 +4995,100 @@
    "review_notes": []
   },
   {
+   "id": "hurricane",
+   "title": "Hurricane",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "White rum",
+     "canonical": "white rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Dark rum",
+     "canonical": "dark rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Passion fruit puree",
+     "canonical": "passion fruit puree",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Orange juice",
+     "canonical": "orange juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.25,
+     "unit": "oz",
+     "item": "Grenadine",
+     "canonical": "grenadine",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and strain over fresh ice",
+   "strain": "single",
+   "glassware": "tall glass",
+   "ice": "with ice",
+   "garnish": "Orange slice and cherry",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "long-drink",
+    "shaken",
+    "sour",
+    "tiki"
+   ],
+   "base_spirits": [
+    "rum"
+   ],
+   "spirits": [
+    "rum"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 4.75,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "i-saw-mommy",
    "title": "I Saw Mommy",
    "ingredients": [
@@ -3798,6 +5248,151 @@
     "fernet"
    ],
    "spirits": [],
+   "non_alcoholic": false,
+   "total_oz": 3.25,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "irish-coffee",
+   "title": "Irish Coffee",
+   "ingredients": [
+    {
+     "amount": 1.5,
+     "unit": "oz",
+     "item": "Irish whiskey",
+     "canonical": "irish whiskey",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "barspoon",
+     "item": "Sugar",
+     "canonical": "sugar",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 4,
+     "unit": "oz",
+     "item": "Hot coffee",
+     "canonical": "coffee",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Lightly whipped heavy cream, floated",
+     "canonical": "heavy cream",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Stir the whiskey and sugar into the hot coffee, then float the cream over the back of a spoon",
+   "strain": null,
+   "glassware": "large mug",
+   "ice": null,
+   "garnish": null,
+   "notes": "Serve hot",
+   "tools": [
+    "barspoon"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "built",
+    "coffee",
+    "hot"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 6.84,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "jack-rose",
+   "title": "Jack Rose",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Applejack",
+     "canonical": "applejack",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Grenadine",
+     "canonical": "grenadine",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Lemon twist",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "brandy"
+   ],
+   "spirits": [
+    "brandy"
+   ],
    "non_alcoholic": false,
    "total_oz": 3.25,
    "needs_review": false,
@@ -4407,6 +6002,84 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.25,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "last-word",
+   "title": "Last Word",
+   "ingredients": [
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Green Chartreuse",
+     "canonical": "green chartreuse",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Maraschino liqueur",
+     "canonical": "maraschino liqueur",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": null,
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "herbal",
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.0,
    "needs_review": false,
    "review_notes": []
   },
@@ -5173,6 +6846,84 @@
    "review_notes": []
   },
   {
+   "id": "mai-tai",
+   "title": "Mai Tai",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Aged rum",
+     "canonical": "aged rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Orange curacao",
+     "canonical": "orange curacao",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Orgeat",
+     "canonical": "orgeat",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and strain over crushed ice",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "crushed",
+   "garnish": "Mint sprig and spent lime shell",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "on-the-rocks",
+    "shaken",
+    "sour",
+    "tiki"
+   ],
+   "base_spirits": [
+    "rum"
+   ],
+   "spirits": [
+    "rum"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 4.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "maia",
    "title": "Maia",
    "ingredients": [
@@ -5410,6 +7161,145 @@
    ],
    "spirits": [
     "mezcal"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.75,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "manhattan",
+   "title": "Manhattan",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Rye whiskey",
+     "canonical": "rye whiskey",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Sweet vermouth",
+     "canonical": "sweet vermouth",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "dash",
+     "item": "Angostura bitters",
+     "canonical": "angostura bitters",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Stir with ice and strain into a chilled coupe",
+   "strain": "single",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Cherry",
+   "notes": null,
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.06,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "margarita",
+   "title": "Margarita",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Blanco tequila",
+     "canonical": "blanco tequila",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Cointreau",
+     "canonical": "cointreau",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and strain over fresh ice",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "with ice",
+   "garnish": "Lime wheel",
+   "notes": "Rim the glass with salt if you like",
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "on-the-rocks",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "tequila"
+   ],
+   "spirits": [
+    "tequila"
    ],
    "non_alcoholic": false,
    "total_oz": 3.75,
@@ -6240,6 +8130,158 @@
    "review_notes": []
   },
   {
+   "id": "mint-julep",
+   "title": "Mint Julep",
+   "ingredients": [
+    {
+     "amount": 2.5,
+     "unit": "oz",
+     "item": "Bourbon",
+     "canonical": "bourbon",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 8,
+     "unit": "count",
+     "item": "Mint leaves",
+     "canonical": "mint",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Gently press the mint with the syrup in the glass, add bourbon, fill with crushed ice, and stir until the glass frosts",
+   "strain": null,
+   "glassware": "rocks",
+   "ice": "crushed",
+   "garnish": "Mint sprig",
+   "notes": null,
+   "tools": [
+    "muddler",
+    "barspoon"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "built",
+    "on-the-rocks"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "mojito",
+   "title": "Mojito",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "White rum",
+     "canonical": "white rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 8,
+     "unit": "count",
+     "item": "Mint leaves",
+     "canonical": "mint",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": null,
+     "unit": "top",
+     "item": "Soda water",
+     "canonical": "soda water",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Gently press the mint with the syrup and lime juice in the glass, add rum and crushed ice, stir, and top with soda",
+   "strain": null,
+   "glassware": "collins",
+   "ice": "crushed",
+   "garnish": "Mint sprig",
+   "notes": null,
+   "tools": [
+    "muddler",
+    "barspoon"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "built",
+    "long-drink"
+   ],
+   "base_spirits": [
+    "rum"
+   ],
+   "spirits": [
+    "rum"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.25,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "monte-nero",
    "title": "Monte Nero",
    "ingredients": [
@@ -6314,6 +8356,71 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.5,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "moscow-mule",
+   "title": "Moscow Mule",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Vodka",
+     "canonical": "vodka",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": null,
+     "unit": "top",
+     "item": "Ginger beer (about 4 oz)",
+     "canonical": "ginger beer",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Build over ice and top with ginger beer",
+   "strain": null,
+   "glassware": "highball",
+   "ice": "with ice",
+   "garnish": "Lime wedge",
+   "notes": "Traditionally served in a copper mug",
+   "tools": [],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "built",
+    "long-drink"
+   ],
+   "base_spirits": [
+    "vodka"
+   ],
+   "spirits": [
+    "vodka"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 2.5,
    "needs_review": false,
    "review_notes": []
   },
@@ -6498,6 +8605,77 @@
    "review_notes": []
   },
   {
+   "id": "negroni",
+   "title": "Negroni",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Campari",
+     "canonical": "campari",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Sweet vermouth",
+     "canonical": "sweet vermouth",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Stir with ice and strain over a large cube",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "big cube",
+   "garnish": "Orange peel",
+   "notes": null,
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "bitter",
+    "on-the-rocks",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "negroni-paradiso",
    "title": "Negroni Paradiso",
    "ingredients": [
@@ -6586,6 +8764,86 @@
    ],
    "non_alcoholic": false,
    "total_oz": 5.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "negroni-svegliato",
+   "title": "Negroni Svegliato",
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "London dry gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Campari",
+     "canonical": "campari",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Coffee-brewed sweet vermouth (Cicala uses Cocchi Vermouth di Torino)",
+     "canonical": "coffee-brewed sweet vermouth",
+     "homemade": true,
+     "made_from": [
+      "sweet vermouth"
+     ]
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Stir with ice, strain over a large cube, and express an orange twist over the glass",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "big cube",
+   "garnish": "Orange twist, expressed",
+   "notes": "Also titled A Coffee Negroni. The publication was not stated in the pasted text",
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [
+    {
+     "name": "Coffee-brewed sweet vermouth",
+     "summary": "Brew 25 g of espresso-roast coffee using 240 ml of sweet vermouth in place of the water. Any brewing method works (moka pot, French press, pour-over, or drip)."
+    }
+   ],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "web",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": "Cicala",
+    "city": "Philadelphia",
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "bitter",
+    "coffee",
+    "needs-prep",
+    "on-the-rocks",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.0,
    "needs_review": false,
    "review_notes": []
   },
@@ -6811,6 +9069,85 @@
    "review_notes": []
   },
   {
+   "id": "oaxaca-old-fashioned",
+   "title": "Oaxaca Old Fashioned",
+   "ingredients": [
+    {
+     "amount": 1.5,
+     "unit": "oz",
+     "item": "Reposado tequila",
+     "canonical": "reposado tequila",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Mezcal",
+     "canonical": "mezcal",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "barspoon",
+     "item": "Agave syrup",
+     "canonical": "agave syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "dash",
+     "item": "Angostura bitters",
+     "canonical": "angostura bitters",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Stir with ice and strain over a large cube",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "big cube",
+   "garnish": "Orange peel",
+   "notes": null,
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "on-the-rocks",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "tequila"
+   ],
+   "spirits": [
+    "mezcal",
+    "tequila"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 2.23,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "oaxacan-on-broken-glass",
    "title": "Oaxacan on Broken Glass",
    "ingredients": [
@@ -6998,6 +9335,76 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.03,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "old-fashioned",
+   "title": "Old Fashioned",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Bourbon",
+     "canonical": "bourbon",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.25,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "dash",
+     "item": "Angostura bitters",
+     "canonical": "angostura bitters",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Stir with ice and strain over a large cube",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "big cube",
+   "garnish": "Orange peel",
+   "notes": "Rye works equally well",
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "on-the-rocks",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 2.31,
    "needs_review": false,
    "review_notes": []
   },
@@ -7278,6 +9685,83 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.87,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "painkiller",
+   "title": "Painkiller",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Dark rum",
+     "canonical": "dark rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 4,
+     "unit": "oz",
+     "item": "Pineapple juice",
+     "canonical": "pineapple juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Orange juice",
+     "canonical": "orange juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Cream of coconut",
+     "canonical": "cream of coconut",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and strain over fresh ice",
+   "strain": "single",
+   "glassware": "tall glass",
+   "ice": "with ice",
+   "garnish": "Freshly grated nutmeg",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "long-drink",
+    "shaken",
+    "tiki"
+   ],
+   "base_spirits": [
+    "rum"
+   ],
+   "spirits": [
+    "rum"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 8.0,
    "needs_review": false,
    "review_notes": []
   },
@@ -7587,6 +10071,91 @@
    "review_notes": []
   },
   {
+   "id": "paloma",
+   "title": "Paloma",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Blanco tequila",
+     "canonical": "blanco tequila",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Grapefruit juice",
+     "canonical": "grapefruit juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Agave syrup",
+     "canonical": "agave syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": null,
+     "unit": "top",
+     "item": "Soda water",
+     "canonical": "soda water",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake the first four ingredients with ice, strain over fresh ice, and top with soda",
+   "strain": "single",
+   "glassware": "highball",
+   "ice": "with ice",
+   "garnish": "Grapefruit wedge",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "long-drink",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "tequila"
+   ],
+   "spirits": [
+    "tequila"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 5.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "paper-plane",
    "title": "Paper Plane",
    "ingredients": [
@@ -7772,6 +10341,89 @@
    "review_notes": []
   },
   {
+   "id": "penicillin",
+   "title": "Penicillin",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Blended scotch",
+     "canonical": "scotch",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Honey-ginger syrup",
+     "canonical": "honey ginger syrup",
+     "homemade": true,
+     "made_from": []
+    },
+    {
+     "amount": 0.25,
+     "unit": "oz",
+     "item": "Islay scotch, floated",
+     "canonical": "islay scotch",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake the first three ingredients with ice, strain over a large cube, and float the Islay scotch on top",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "big cube",
+   "garnish": "Candied ginger",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [
+    {
+     "name": "Honey-ginger syrup",
+     "summary": "Warm equal parts honey and water with a handful of sliced fresh ginger, steep for about 20 minutes, strain, and cool."
+    }
+   ],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "needs-prep",
+    "on-the-rocks",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.75,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "philadelphia-fish-house-punch",
    "title": "Philadelphia Fish House Punch",
    "ingredients": [
@@ -7940,6 +10592,92 @@
    "review_notes": []
   },
   {
+   "id": "pisco-sour",
+   "title": "Pisco Sour",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Pisco",
+     "canonical": "pisco",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Lime juice",
+     "canonical": "lime juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "count",
+     "item": "Egg white",
+     "canonical": "egg white",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 3,
+     "unit": "drop",
+     "item": "Angostura bitters",
+     "canonical": "angostura bitters",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Dry shake, then shake with ice and double strain into a chilled coupe; dot the foam with bitters",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": null,
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "foamy",
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "brandy"
+   ],
+   "spirits": [
+    "brandy"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.75,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "pistachio-limoncello-spritz",
    "title": "Pistachio Limoncello Spritz",
    "ingredients": [
@@ -8021,6 +10759,74 @@
    ],
    "non_alcoholic": false,
    "total_oz": 2.92,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "pina-colada",
+   "title": "Piña Colada",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "White rum",
+     "canonical": "white rum",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1.5,
+     "unit": "oz",
+     "item": "Cream of coconut",
+     "canonical": "cream of coconut",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 3,
+     "unit": "oz",
+     "item": "Pineapple juice",
+     "canonical": "pineapple juice",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "blend",
+   "method_detail": "Blend with about 1 cup of crushed ice until smooth",
+   "strain": null,
+   "glassware": "tall glass",
+   "ice": null,
+   "garnish": "Pineapple wedge and cherry",
+   "notes": "Without a blender, shake hard with ice and strain over crushed ice",
+   "tools": [
+    "blender"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "blended",
+    "long-drink",
+    "tiki"
+   ],
+   "base_spirits": [
+    "rum"
+   ],
+   "spirits": [
+    "rum"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 6.5,
    "needs_review": false,
    "review_notes": []
   },
@@ -9081,6 +11887,76 @@
    "review_notes": []
   },
   {
+   "id": "rob-roy",
+   "title": "Rob Roy",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Scotch",
+     "canonical": "scotch",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Sweet vermouth",
+     "canonical": "sweet vermouth",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 2,
+     "unit": "dash",
+     "item": "Angostura bitters",
+     "canonical": "angostura bitters",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Stir with ice and strain into a chilled glass",
+   "strain": "single",
+   "glassware": "nick & nora",
+   "ice": null,
+   "garnish": "Cherry",
+   "notes": null,
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.06,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "roku-negroni",
    "title": "Roku Negroni",
    "ingredients": [
@@ -9403,6 +12279,85 @@
    "review_notes": []
   },
   {
+   "id": "sazerac",
+   "title": "Sazerac",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Rye whiskey",
+     "canonical": "rye whiskey",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.25,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 3,
+     "unit": "dash",
+     "item": "Peychaud's bitters",
+     "canonical": "peychauds bitters",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": null,
+     "unit": "rinse",
+     "item": "Absinthe",
+     "canonical": "absinthe",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "stir",
+   "method_detail": "Rinse a chilled rocks glass with absinthe and discard the excess; stir the rest with ice and strain into the glass, no ice",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": null,
+   "garnish": "Lemon peel",
+   "notes": null,
+   "tools": [
+    "mixing glass",
+    "barspoon",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "herbal",
+    "on-the-rocks",
+    "spirit-forward",
+    "stirred"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 2.34,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "senor-monty",
    "title": "Señor Monty",
    "ingredients": [
@@ -9492,6 +12447,75 @@
    ],
    "non_alcoholic": false,
    "total_oz": 5.0,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "sidecar",
+   "title": "Sidecar",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Cognac",
+     "canonical": "cognac",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Cointreau",
+     "canonical": "cointreau",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and double strain into a chilled coupe",
+   "strain": "double",
+   "glassware": "coupe",
+   "ice": null,
+   "garnish": "Orange peel",
+   "notes": "A sugar rim is optional",
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "served-up",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "brandy"
+   ],
+   "spirits": [
+    "brandy"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
    "needs_review": false,
    "review_notes": []
   },
@@ -10368,6 +13392,83 @@
    "review_notes": []
   },
   {
+   "id": "tom-collins",
+   "title": "Tom Collins",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Gin",
+     "canonical": "gin",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.5,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": null,
+     "unit": "top",
+     "item": "Soda water",
+     "canonical": "soda water",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake the first three ingredients with ice, strain over fresh ice, and top with soda",
+   "strain": "single",
+   "glassware": "collins",
+   "ice": "with ice",
+   "garnish": "Lemon wheel and cherry",
+   "notes": null,
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "long-drink",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "gin"
+   ],
+   "spirits": [
+    "gin"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
    "id": "tomatini",
    "title": "Tomatini",
    "ingredients": [
@@ -10777,6 +13878,141 @@
    ],
    "non_alcoholic": false,
    "total_oz": 3.5,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "whiskey-sour",
+   "title": "Whiskey Sour",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Bourbon",
+     "canonical": "bourbon",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Lemon juice",
+     "canonical": "lemon juice",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 0.75,
+     "unit": "oz",
+     "item": "Simple syrup",
+     "canonical": "simple syrup",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "shake",
+   "method_detail": "Shake with ice and strain over fresh ice",
+   "strain": "single",
+   "glassware": "rocks",
+   "ice": "with ice",
+   "garnish": "Orange slice and cherry",
+   "notes": "For a foamy version, add 1 egg white and dry shake first",
+   "tools": [
+    "shaker",
+    "strainer"
+   ],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "on-the-rocks",
+    "shaken",
+    "sour"
+   ],
+   "base_spirits": [
+    "whiskey"
+   ],
+   "spirits": [
+    "whiskey"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 3.5,
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "id": "white-russian",
+   "title": "White Russian",
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "oz",
+     "item": "Vodka",
+     "canonical": "vodka",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Coffee liqueur",
+     "canonical": "coffee liqueur",
+     "homemade": false,
+     "made_from": []
+    },
+    {
+     "amount": 1,
+     "unit": "oz",
+     "item": "Heavy cream",
+     "canonical": "heavy cream",
+     "homemade": false,
+     "made_from": []
+    }
+   ],
+   "method": "build",
+   "method_detail": "Build over ice, floating the cream on top",
+   "strain": null,
+   "glassware": "rocks",
+   "ice": "with ice",
+   "garnish": null,
+   "notes": null,
+   "tools": [],
+   "preps": [],
+   "servings": null,
+   "related": [],
+   "source": {
+    "type": "standard",
+    "name": null,
+    "issue": null,
+    "creator": null,
+    "bar": null,
+    "city": null,
+    "adapted": false
+   },
+   "title_invented": false,
+   "tags": [
+    "built",
+    "coffee",
+    "on-the-rocks"
+   ],
+   "base_spirits": [
+    "vodka"
+   ],
+   "spirits": [
+    "vodka"
+   ],
+   "non_alcoholic": false,
+   "total_oz": 4.0,
    "needs_review": false,
    "review_notes": []
   },

@@ -108,6 +108,7 @@
   function sourceLine(r) {
     var s = r.source || {}, parts = [];
     if (s.type === "handwritten card") return "Handwritten card";
+    if (s.type === "standard") return "Standard recipe";
     if (s.creator) parts.push(s.creator);
     if (s.bar) parts.push(s.bar);
     if (s.city) parts.push(s.city);
@@ -115,8 +116,8 @@
   }
   function sourceDetail(r) {
     var s = r.source || {}, out = [];
-    if (s.type && s.type !== "handwritten card") {
-      var from = s.name ? s.name + (s.issue ? " (" + s.issue + ")" : "") : L.cap(s.type);
+    if (s.type && s.type !== "handwritten card" && s.type !== "standard") {
+      var from = s.name ? s.name + (s.issue ? " (" + s.issue + ")" : "") : (s.type === "web" ? "a web recipe" : L.cap(s.type));
       out.push((s.adapted ? "Adapted, from " : "From ") + from);
     }
     return out.join("");

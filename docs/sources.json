@@ -399,6 +399,13 @@
    ]
   },
   {
+   "name": "Cicala",
+   "city": "Philadelphia",
+   "recipes": [
+    "negroni-svegliato"
+   ]
+  },
+  {
    "name": "Colonia Verde",
    "city": "Brooklyn",
    "recipes": [
